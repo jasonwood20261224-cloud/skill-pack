@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.4",
+ "pack_version": "0.3.5",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -985,13 +985,13 @@
   {
    "industry": "通用必装",
    "entries": 12,
-   "tested": 7,
+   "tested": 11,
    "pack": "packs/通用必装.md"
   },
   {
    "industry": "视频制作",
    "entries": 21,
-   "tested": 18,
+   "tested": 20,
    "pack": "packs/短视频创作者.md"
   },
   {
@@ -1091,14 +1091,15 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 84,
-  "tested_ratio": "61%",
+  "tested": 90,
+  "tested_ratio": "65%",
   "new_tested_v033": 4,
-  "pass": 31,
-  "conditional": 41,
+  "pass": 33,
+  "conditional": 45,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
-  "new_tested_v034": 7
+  "new_tested_v034": 7,
+  "new_tested_v035": 6
  },
  "tested_entries": [
   {
@@ -1604,6 +1605,42 @@
    "industry": "3D与游戏",
    "verdict": "conditional",
    "score": 64
+  },
+  {
+   "name": "mcp-builder (Anthropic官方)",
+   "industry": "通用必装",
+   "verdict": "conditional",
+   "score": 78
+  },
+  {
+   "name": "webapp-testing (Anthropic官方)",
+   "industry": "通用必装",
+   "verdict": "pass",
+   "score": 88
+  },
+  {
+   "name": "addyosmani/agent-skills",
+   "industry": "通用必装",
+   "verdict": "pass",
+   "score": 85
+  },
+  {
+   "name": "agent-browser (Vercel)",
+   "industry": "通用必装",
+   "verdict": "conditional",
+   "score": 78
+  },
+  {
+   "name": "yt-dlp",
+   "industry": "视频制作",
+   "verdict": "conditional",
+   "score": 80
+  },
+  {
+   "name": "canvas-design + rembg 封面组合",
+   "industry": "视频制作",
+   "verdict": "conditional",
+   "score": 80
   }
  ]
 }

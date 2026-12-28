@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.5 · 2026-12-28
+- P1 实测推进：新测 6 条，pass 2（webapp-testing 静态+动态两条路真跑通、默认勾；addyosmani/agent-skills 方法论样本真跑通、精选子集可选不全勾）、conditional 4（mcp-builder：Python 指南未跟上 mcp SDK v2，照抄 FastMCP 导入必报错，须钉 mcp<2，evaluation 需付费 key 未验；agent-browser：postinstall 下载二进制/Chrome，未硬装真跑；yt-dlp：源码 Unlicense 但二进制含 GPLv3+，合规红线只下自有/授权内容，未真跑下载；canvas-design+rembg：封面样例真产出，rembg 默认模型 bria-rmbg 商用需付费协议、须显式指定 u2net/birefnet，抠图未真跑）。
+- 累计 137 条、已实测 90/137（65%）；16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
+
 ## v0.3.4 · 2026-12-28
 - P0 清零：新实测最后 7 条 P0，均为 conditional（默认不勾、缺什么写清）：Anthropic 文档四件套（四文件夹 LICENSE 逐个核实 Apache-2.0，自写样例四格式造+回读跑通，上游 validate/recalc 脚本未实跑、依赖需自装）、Remotion 官方 skills（仓库仍无 LICENSE、本体自有许可证，团队商用需付费 Company License）、Claude-Code-Game-Studios（MIT，hooks 面大、强绑定 Claude Code）、blender-skills×2（均 MIT，本机无 Blender 未建模渲染；arjun988 版 meshy-3d 子项需付费 key）、opengame（Apache-2.0，大型 monorepo 需 LFS+Studio+MCP）、scenario-labs/skills（MIT 但核心依赖 Scenario 账号与 Creative Units 计费）。
 - 累计 137 条、已实测 84/137（61%）；16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
