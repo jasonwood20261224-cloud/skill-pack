@@ -1,0 +1,22 @@
+{
+  "_说明": "复制为 my-selection.json 后由入口 skill 维护；本地文件不提交仓库。state: installed=已装跳过 / skipped=不装别再推 / pending=已勾选待装",
+  "identity": "短视频创作者",
+  "skills": {
+    "last30days": {
+      "state": "installed",
+      "installed_at": "2026-12-28",
+      "verified_at": null,
+      "note": ""
+    },
+    "huashu-motion": {
+      "state": "skipped",
+      "checked_at": "2026-12-28",
+      "note": "与 explainer 重叠"
+    },
+    "explainer-video": {
+      "state": "pending",
+      "checked_at": "2026-12-28",
+      "note": ""
+    }
+  }
+}

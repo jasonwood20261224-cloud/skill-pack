@@ -1,0 +1,300 @@
+{
+  "advanced_pending_deploy": [
+    {
+      "name": "blender-mcp",
+      "recommendation": "advanced",
+      "default_checked": false
+    },
+    {
+      "name": "comfyui-video",
+      "recommendation": "advanced",
+      "default_checked": false
+    },
+    {
+      "name": "concat-video",
+      "recommendation": "advanced",
+      "default_checked": false
+    },
+    {
+      "name": "openscreen-demo",
+      "recommendation": "advanced",
+      "default_checked": false
+    },
+    {
+      "name": "threejs-video",
+      "recommendation": "advanced",
+      "default_checked": false
+    },
+    {
+      "name": "super-muse-skill",
+      "recommendation": "advanced",
+      "default_checked": false
+    }
+  ],
+  "cold_candidates_not_in_pack": [
+    {
+      "name": "lemo-opuscar",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "hallmark",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "anything2explainer(非商用)",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "hyperframes",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "grok_x_search",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "motion-muse-editing",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "after-effects-motion",
+      "recommendation": "excluded",
+      "default_checked": false
+    },
+    {
+      "name": "muse-video-prompts",
+      "recommendation": "excluded",
+      "default_checked": false
+    }
+  ],
+  "note": "种子为自家热档12个真在用skill；未实测明确标注。装先登记，7天验证，30天未用报批淘汰。",
+  "pack_version": "0.1.1",
+  "skills": [
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "last30days",
+      "pack": [
+        "通用必装",
+        "短视频创作者"
+      ],
+      "pitfalls": "数据源偶失效",
+      "role": "选题调研",
+      "size": "20M",
+      "source": "mvanhorn/last30days",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
+      "installability": "installable"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "social-media-research-skills",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "数据层付费API，不买key只用方法论",
+      "role": "选题调研",
+      "size": "260K",
+      "source": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
+      "installability": "installable"
+    },
+    {
+      "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
+      "license": "自制",
+      "name": "family-drama-writing",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "只提上限不执行",
+      "role": "编剧",
+      "size": "16K",
+      "source": "自制",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": false,
+      "installability": "reference-only"
+    },
+    {
+      "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
+      "license": "自制",
+      "name": "siko-family-writer",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "强绑定自家项目，对外需脱敏",
+      "role": "编剧",
+      "size": "16K",
+      "source": "自制",
+      "status": "热",
+      "tested": true,
+      "recommendation": "optional",
+      "default_checked": false,
+      "installability": "reference-only"
+    },
+    {
+      "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
+      "license": "自制",
+      "name": "family_either_or_propositions",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "去AI味不等于口语化",
+      "role": "编剧",
+      "size": "8K",
+      "source": "自制",
+      "status": "热",
+      "tested": true,
+      "recommendation": "optional",
+      "default_checked": false,
+      "installability": "reference-only"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "muse-video-prompt-skill",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "跨段锁脸弱，参考图必须真传",
+      "role": "分镜",
+      "size": "1.6M",
+      "source": "https://github.com/masonmosen/muse-video-prompt-skill",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
+      "installability": "installable"
+    },
+    {
+      "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
+      "license": "自制",
+      "name": "studio-motion-editing",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "红线严，达不到不交付",
+      "role": "动效剪辑",
+      "size": "16K",
+      "source": "自制",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": false,
+      "installability": "reference-only"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "explainer-video",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "重3D本机无GPU卡死走云端GPU；商用避频道标识",
+      "role": "动效剪辑",
+      "size": "62M",
+      "source": "https://github.com/doorlessai/explainer-video",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
+      "installability": "installable"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "huashu-motion",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "与explainer部分重叠",
+      "role": "动效剪辑",
+      "size": "420K",
+      "source": "alchaincyf/huashu-motion",
+      "status": "热",
+      "tested": true,
+      "recommendation": "optional",
+      "default_checked": false,
+      "installability": "installable"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "design-taste-frontend",
+      "pack": [
+        "通用必装",
+        "短视频创作者"
+      ],
+      "pitfalls": "资产包未全量",
+      "role": "设计验收",
+      "size": "12K",
+      "source": "Leonxlnx/taste-skill",
+      "status": "热",
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
+      "installability": "installable"
+    },
+    {
+      "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
+      "license": "自制",
+      "name": "visual_style_selection",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "选项必须带图",
+      "role": "设计验收",
+      "size": "8K",
+      "source": "自制",
+      "status": "热",
+      "tested": true,
+      "recommendation": "optional",
+      "default_checked": false,
+      "installability": "reference-only"
+    },
+    {
+      "install": "从原仓库安装，装前审查",
+      "license": "MIT",
+      "name": "nuwa-skill",
+      "pack": [
+        "短视频创作者"
+      ],
+      "pitfalls": "蒸馏靠原料质量",
+      "role": "设计验收",
+      "size": "604K",
+      "source": "https://github.com/alchaincyf/nuwa-skill",
+      "status": "热",
+      "tested": true,
+      "recommendation": "optional",
+      "default_checked": false,
+      "installability": "installable"
+    }
+  ],
+  "updated": "2026-12-28",
+  "selection": {
+    "states": {
+      "recommended": "推荐：默认勾选 [x]，整包确认时一并安装（仍逐个审查）",
+      "optional": "可选：默认不勾 [ ]，用户点名/报编号才装",
+      "installed": "已装：本机已检测到，锁定显示 [✓已装]，自动跳过不重装（只提示有无更新）",
+      "skipped": "不装：用户明确跳过，记入本地 my-selection.json，下次默认不勾且不重复推销，除非有重大更新并说明",
+      "advanced": "进阶：本体待部署/待验证，不可勾选安装，只登记意向",
+      "excluded": "不进包：冷档/非商用等，只留淘汰理由，不可勾选"
+    },
+    "user_state_file": "my-selection.json（本地文件，不提交仓库；模板见 my-selection.example.json）",
+    "user_state_fields": "per skill: state(installed|skipped|pending) / checked_at / installed_at / verified_at / note",
+    "note": "registry.json 只定义目录与默认勾选；每个人的已装/不装状态只写本地 my-selection.json，公开仓库不含任何用户状态。"
+  }
+}
