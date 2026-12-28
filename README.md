@@ -7,10 +7,10 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.1.1)
+## 现在有什么 / What's inside (v0.2.0)
 
-- **通用必装包 General Essentials**（5 个能力位 / 5 capability slots）：所有身份共用，新智能体先确认这 5 个。Shared by every identity; confirm these five first on a fresh agent.
-- **短视频创作者包 Short-Video Creator Pack**（旗舰 / flagship，12 个真在用 / 12 in daily use）：从 33 个实装 skill 里筛出的热档，全部真跑过；进阶区 6 个本体待部署，不冒充可用；冷档 8 个装过又弃，理由写明。The hot tier screened from 33 installed skills, all genuinely run; 6 advanced entries await their runtime, honestly labeled; 8 cold entries were installed and dropped, with reasons.
+- **通用必装包 General Essentials**：实测三件默认勾选 + 强候选未实测（find-skills / skill-creator / Anthropic 文档四件套 / planning-with-files / 方法论三选一 / frontend-design / agent-browser 等，官方/高星大家都需要的，默认不勾、测过才升级）。Tested essentials pre-checked, plus strong untested candidates (official/high-star, unchecked until tested).
+- **短视频创作者包 Short-Video Creator Pack**（旗舰 / flagship）：12 个实测热档真跑过 + 13 个强候选未实测（Remotion/GSAP 官方、Cinetic、HyperFrames、video-use、WhisperX、auto-editor、edge-tts、MoneyPrinterTurbo、yt-dlp 等）；进阶区本体待部署不冒充，冷档装过又弃理由写明。12 tested in daily use + 13 strong untested candidates; advanced/cold honestly labeled.
 
 ## 怎么用 / How to use
 
@@ -28,7 +28,7 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 - 同功能只留一个，去重优先于堆量。One skill per job; dedupe beats volume.
 - 非商用许可证当面标注，商用场景默认不进包。Non-commercial licenses flagged upfront; excluded from commercial packs by default.
 - 本体待部署的封装只进进阶区，写明缺什么机器。Wrappers awaiting their runtime stay in the advanced section, with missing hardware stated.
-- 星数/安装量只作参考，把关依据是实测。Stars and install counts are reference only; the gate is hands-on testing.
+- 选型不只参照维护者个人装机：官方出品/高星高安装量决定强候选池（大家都需要的），实测决定默认勾选。星数/安装量只作参考，把关依据是实测。Selection is not just the maintainer's setup: official/high-star picks form the candidate pool; hands-on testing decides defaults.
 - 本仓库只收录清单与实测结论，不再分发上游代码；每个 skill 从其原仓库安装，许可证以原仓库为准。
   This repo lists verdicts only and redistributes no upstream code; install each skill from its original repo, under its original license.
 

@@ -1,7 +1,7 @@
 # 勾选目录 Catalog（通用包 + 短视频创作者包）
 
 > 用法：智能体先扫本机已装 skill，把已装的标 `[✓已装]` 自动跳过；其余按下面默认勾选呈现，你回编号增减即可（如「装 1 3 5」「去掉 7」「全选推荐」「可选也全装」）。确认后才逐个审查安装。
-> 状态说明：**推荐**=默认勾选 `[x]`；**可选**=默认不勾 `[ ]`；**已装**=锁定跳过；**不装**=你跳过的记入本地 `my-selection.json`，下次不再推；**进阶/不进包**=不可勾选，只看理由。
+> 状态说明：**推荐**=默认勾选 `[x]`；**可选**=默认不勾 `[ ]`；**已装**=锁定跳过；**不装**=你跳过的记入本地 `my-selection.json`，下次不再推；**强候选·未实测**=官方/高星大家都需要的，默认不勾，勾选=审查后试装+验证，测过才升级推荐；**进阶/不进包**=不可勾选，只看理由。
 
 ## 通用必装（所有身份）
 
@@ -34,10 +34,15 @@
 blender-mcp / comfyui-video / concat-video / openscreen-demo / threejs-video / super-muse-skill —— 可登记意向，条件具备（GPU/桌面本体/验证通过）后再开放勾选。
 
 ## 不进包（不可勾选，装过又弃）
-lemo-opuscar、hallmark、anything2explainer（非商用）、hyperframes、grok_x_search、motion-muse-editing、after-effects-motion、muse-video-prompts —— 理由见创作者包冷档说明。
+lemo-opuscar、hallmark、anything2explainer（非商用）、grok_x_search、motion-muse-editing、after-effects-motion、muse-video-prompts —— 理由见创作者包冷档说明。
 
 ## 回复示例
 - 「全选推荐」→ 只装所有 `[x]` 且未装的
 - 「装 2 6 8，不要 9」→ 按编号增减
 - 「可选也全装」→ 推荐+可选全装（自制未公开的只登记需求）
 - 「9 不装，以后别推」→ 记入本地不装名单
+
+## 强候选·未实测（v0.2 新增，默认不勾）
+通用：G6 find-skills / G7 skill-creator / G3' Anthropic文档四件套 / G8 planning-with-files / G9 方法论三选一（superpowers·mattpocock·addyosmani）/ G10 frontend-design（与G2二选一）/ G4' agent-browser / G11 mcp-builder·webapp-testing（进阶）/ G12 claude-mem（可选）。详情见 `packs/通用必装.md`。
+创作者：13 Remotion官方 / 14 GSAP官方 / 15 Cinetic / 16 HyperFrames（冷档翻案）/ 17 video-use / 18 WhisperX / 19 auto-editor / 20 edge-tts（商用风险）/ 21 MoneyPrinterTurbo / 22 yt-dlp / 23 instagram-agent-skill / 24 canvas-design+rembg / 25 CosyVoice（进阶）。详情见 `packs/短视频创作者.md`。
+回复「试装 G7 15 19」即按强候选流程逐个审查试装并给验证任务；不回复则只进测试队列排期实测。

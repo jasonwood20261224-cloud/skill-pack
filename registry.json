@@ -48,11 +48,6 @@
       "default_checked": false
     },
     {
-      "name": "hyperframes",
-      "recommendation": "excluded",
-      "default_checked": false
-    },
-    {
       "name": "grok_x_search",
       "recommendation": "excluded",
       "default_checked": false
@@ -73,8 +68,8 @@
       "default_checked": false
     }
   ],
-  "note": "种子为自家热档12个真在用skill；未实测明确标注。装先登记，7天验证，30天未用报批淘汰。",
-  "pack_version": "0.1.1",
+  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
+  "pack_version": "0.2.0",
   "skills": [
     {
       "install": "从原仓库安装，装前审查",
@@ -291,10 +286,464 @@
       "installed": "已装：本机已检测到，锁定显示 [✓已装]，自动跳过不重装（只提示有无更新）",
       "skipped": "不装：用户明确跳过，记入本地 my-selection.json，下次默认不勾且不重复推销，除非有重大更新并说明",
       "advanced": "进阶：本体待部署/待验证，不可勾选安装，只登记意向",
-      "excluded": "不进包：冷档/非商用等，只留淘汰理由，不可勾选"
+      "excluded": "不进包：冷档/非商用等，只留淘汰理由，不可勾选",
+      "candidate": "强候选·未实测：官方/高星大家都需要的，默认不勾 [ ]；勾选=逐个审查后试装+10分钟验证，实测通过才升级为推荐"
     },
     "user_state_file": "my-selection.json（本地文件，不提交仓库；模板见 my-selection.example.json）",
     "user_state_fields": "per skill: state(installed|skipped|pending) / checked_at / installed_at / verified_at / note",
     "note": "registry.json 只定义目录与默认勾选；每个人的已装/不装状态只写本地 my-selection.json，公开仓库不含任何用户状态。"
-  }
+  },
+  "strong_candidates_untested": [
+    {
+      "name": "find-skills (Vercel)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "找 skill",
+      "source": "https://github.com/vercel-labs/skills",
+      "license": "MIT（装前复核）",
+      "stars_snapshot": "仓库约44.7K；skills.sh安装量约4.8M(2026-12-15)",
+      "why_everyone_needs": "skill 应用商店入口：查排行榜、搜索安装",
+      "pitfalls": "禁用其 -g -y 免确认安装路径，只推荐、逐个确认；安全审计曾有 Snyk warn",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "skill-creator (Anthropic官方)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "造 skill",
+      "source": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "stars_snapshot": "仓库212,585(2026-12-27)；安装量约475K",
+      "why_everyone_needs": "官方造/改 skill、跑 eval、测触发率，把重复工作沉淀成 skill",
+      "pitfalls": "未实测：先造一个小 skill 跑触发测试",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "Anthropic 文档四件套 pdf/docx/xlsx/pptx",
+      "pack": [
+        "通用必装",
+        "办公"
+      ],
+      "role": "文档处理",
+      "source": "https://github.com/anthropics/skills",
+      "license": "逐文件夹核（docx已核Apache-2.0；其余装前核LICENSE.txt）",
+      "stars_snapshot": "仓库212,585(2026-12-27)；四者安装量各约225K-286K",
+      "why_everyone_needs": "办公/商家/创作者都要交文档表格演示，官方实现",
+      "pitfalls": "已有内置文档能力时不重复装；脚本装包联网，装前审查",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "frontend-design (Anthropic官方)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "设计判断",
+      "source": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "stars_snapshot": "仓库212,585；安装量约1.3M",
+      "why_everyone_needs": "官方 UI 视觉方向/字体/细节判断，去模板化 AI 味",
+      "pitfalls": "与已实测 design-taste 二选一，同题对照后只留一个，不双装",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "planning-with-files",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "长任务计划",
+      "source": "https://github.com/OthmanAdi/planning-with-files",
+      "license": "MIT",
+      "stars_snapshot": "28,819(2026-12-27)",
+      "why_everyone_needs": "task_plan/findings/progress 落盘，清上下文后恢复计划",
+      "pitfalls": "含 scripts/hooks 需审查；先测跨会话恢复",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "superpowers (obra)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "工作方法论",
+      "source": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "stars_snapshot": "344,509(2026-12-27)",
+      "why_everyone_needs": "15个组合 skill：头脑风暴/计划/TDD/系统调试/完成前验证",
+      "pitfalls": "偏软件开发流程重；与 mattpocock/addyosmani 三选一，不叠装；测非代码任务是否过度流程化",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "mattpocock/skills",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "工作方法论",
+      "source": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "stars_snapshot": "358,553(2026-12-27)",
+      "why_everyone_needs": "小而可组合；grill-me 追问澄清对选题/方案/产品都通用",
+      "pitfalls": "偏工程；方法论三选一",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "工作方法论",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT",
+      "stars_snapshot": "127,005(2026-12-27)",
+      "why_everyone_needs": "26个工程 skill 覆盖 spec→ship 全生命周期",
+      "pitfalls": "方法论三选一，不叠装",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "agent-browser (Vercel)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "浏览器自动化",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "license": "Apache-2.0",
+      "stars_snapshot": "56,891(2026-12-27前后)",
+      "why_everyone_needs": "无障碍树快照+元素引用驱动真浏览器，填表点击截图抽数据",
+      "pitfalls": "权限面大须配安全审查；已有内置浏览器不重复装",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "mcp-builder (Anthropic官方)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "进阶·接工具",
+      "source": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "stars_snapshot": "仓库212,585",
+      "why_everyone_needs": "四阶段构建 MCP server，把自己的工具数据接给智能体",
+      "pitfalls": "开发者向，非全民必装，进阶可选",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "webapp-testing (Anthropic官方)",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "进阶·网页测试",
+      "source": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "stars_snapshot": "仓库212,585；安装量约244K",
+      "why_everyone_needs": "Playwright 测本地 Web 应用、截图、看日志，交付前自验",
+      "pitfalls": "需 Playwright 环境",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "claude-mem",
+      "pack": [
+        "通用必装"
+      ],
+      "role": "跨会话记忆",
+      "source": "https://github.com/thedotmack/claude-mem",
+      "license": "Apache-2.0（核心；云同步为商业扩展）",
+      "stars_snapshot": "124,329(2026-12-27)",
+      "why_everyone_needs": "跨会话持久记忆，不再每次重新交代背景",
+      "pitfalls": "重型：后台 worker+观察者模型成本，隐私成本明示；先测轻的 planning-with-files",
+      "priority": "P2",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "Remotion 官方 skills",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "动效剪辑",
+      "source": "https://github.com/remotion-dev/skills",
+      "license": "仓库无LICENSE；Remotion本体自有许可证（个人及≤3人团队免费含商用，4人+需Company License）",
+      "stars_snapshot": "10,439(2026-12-28)",
+      "why_everyone_needs": "官方14个 skill：React 代码做视频、批量渲染、字幕",
+      "pitfalls": "需Node+Remotion项目，渲染吃CPU/内存；商用先确认团队人数；本机只装3个子skill，完整集未测",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "GSAP 官方 skills",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "动效地基",
+      "source": "https://github.com/greensock/GSAP-skills",
+      "license": "MIT（GSAP及插件免费含商用）",
+      "stars_snapshot": "20,566(2026-12-28)",
+      "why_everyone_needs": "官方8个 skill：core/timeline/ScrollTrigger/SplitText 动效地基",
+      "pitfalls": "本身不渲染视频，需配渲染器；本机已装未进热档，完整联测未做",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "Cinetic Studio 3.1",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "动效剪辑",
+      "source": "https://github.com/Leonxlnx/cinetic",
+      "license": "MIT（音效目录录音各有条款）",
+      "stars_snapshot": "14,465(2026-12-28)",
+      "why_everyone_needs": "brief出发布/讲解片：脚本动画卡音乐导出检查，影片+可改代码，默认1920×1080@60",
+      "pitfalls": "需Python3.10+/FFmpeg/多依赖；token成本自担；商用逐条查音效",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "HyperFrames (HeyGen)",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "动效剪辑",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "stars_snapshot": "115,065(2026-12-28)",
+      "why_everyone_needs": "写HTML渲染确定性MP4，10个skill含字幕/口播剪辑/无脸讲解，不需React",
+      "pitfalls": "v0.2翻案：v0.1.1曾列冷档（与现包重叠），按官方背景+星数强度重评为强候选；需Node22.19+/FFmpeg/无头Chrome吃CPU；云端Studio需账号积分；遥测提示须知情",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "video-use (Browser Use)",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "对话剪辑",
+      "source": "https://github.com/browser-use/video-use",
+      "license": "MIT",
+      "stars_snapshot": "32,818(2026-12-28)",
+      "why_everyone_needs": "丢素材对话剪辑：去口头禅死气、调色、烧字幕、渲染后自检",
+      "pitfalls": "硬依赖ElevenLabs付费key转写（音频上云）；稳定性待测；评估本地WhisperX替代",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "WhisperX",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "字幕",
+      "source": "https://github.com/m-bain/whisperX",
+      "license": "BSD-2-Clause",
+      "stars_snapshot": "27,226(2026-12-28)",
+      "why_everyone_needs": "词级时间戳对齐、VAD、说话人分离，卡拉OK字幕刚需",
+      "pitfalls": "大模型需GPU显存，CPU慢；分离需HF token接受模型条款；中文对齐单独验证",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "auto-editor",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "粗剪",
+      "source": "https://github.com/WyattBlue/auto-editor",
+      "license": "Unlicense",
+      "stars_snapshot": "6,642(2026-12-28)",
+      "why_everyone_needs": "一键去静音死气粗剪，导出Premiere/Resolve/FCP/EDL",
+      "pitfalls": "已转Nim不再发pip；阈值需调参；只做第一刀",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "edge-tts",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "配音",
+      "source": "https://github.com/rany2/edge-tts",
+      "license": "Other/NOASSERTION（商用条款未明）",
+      "stars_snapshot": "13,004(2026-12-28)",
+      "why_everyone_needs": "免key中文神经语音配音，同时出MP3+SRT，零成本入门",
+      "pitfalls": "非官方客户端接口可变/限流；商用授权不清，标注风险、不可作唯一配音方案；文本上云",
+      "priority": "P0",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "MoneyPrinterTurbo",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "一站式成片",
+      "source": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "license": "MIT（素材音乐模型各有条款）",
+      "stars_snapshot": "151,079(2026-12-28)",
+      "why_everyone_needs": "中文生态一站式：主题→脚本→素材→配音→字幕→成片",
+      "pitfalls": "整套应用非skill，封装维护成本高；需LLM+素材key；模板感强上限待测",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "yt-dlp",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "素材抓取",
+      "source": "https://github.com/yt-dlp/yt-dlp",
+      "license": "Unlicense（二进制含GPLv3+）",
+      "stars_snapshot": "218,924(2026-12-28)",
+      "why_everyone_needs": "千站下载、字幕封面音频提取，剪辑流水线第一步",
+      "pitfalls": "只下自己有权利用内容，版权红线写进封装；站点改版即失效需常更新",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "instagram-agent-skill",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "钩子脚本",
+      "source": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "license": "MIT",
+      "stars_snapshot": "14,629(2026-12-28)",
+      "why_everyone_needs": "26种钩子公式打分、脚本节拍表、爆款拆解、去AI味",
+      "pitfalls": "更新停滞平台规则易过期；钩子评分只能杀弱钩子；英文语境需中文抖音本地化",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "canvas-design + rembg 封面组合",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "封面",
+      "source": "https://github.com/anthropics/skills ; https://github.com/danielgatis/rembg",
+      "license": "canvas-design Apache-2.0；rembg代码MIT但默认模型商用需付费协议",
+      "stars_snapshot": "整仓212,855；rembg 26,435(2026-12-28)",
+      "why_everyone_needs": "官方海报设计+抠图拼封面流水线",
+      "pitfalls": "偏艺术海报少字，大字封面需改造；商用换许可干净模型；中文排版待测",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    },
+    {
+      "name": "CosyVoice 3.0",
+      "pack": [
+        "短视频创作者"
+      ],
+      "role": "配音进阶",
+      "source": "https://github.com/QwenAudio/CosyVoice",
+      "license": "Apache-2.0（权重以模型卡为准）",
+      "stars_snapshot": "25,017(2026-12-28)",
+      "why_everyone_needs": "中文零样本克隆、方言、情感语速指令",
+      "pitfalls": "需GPU实用（云端GPU批处理）；模型数GB部署重；克隆他人声音需授权",
+      "priority": "P1",
+      "tested": false,
+      "recommendation": "candidate",
+      "default_checked": false,
+      "installability": "candidate-untested",
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+    }
+  ]
 }
