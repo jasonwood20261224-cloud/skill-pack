@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.8 · 2026-12-28
+- P1 实测推进：新测 6 条，pass 1（claude-skill-management-consultant-B1：Apache-2.0 实读、NOTICE 要求再分发保留署名链回原仓，142 references+16 案例、仅 1 个纯标准库自检脚本，无联网/凭证/付费，中文面包店毛利样例按 Solve 流程结论先行、MECE 拆解算账完整，默认勾；坑：全英文、印度案例偏多需适配）、conditional 5（dzhng/deep-research：20015★/MIT 实读，无 SKILL.md 本质 Node 应用，须 Firecrawl+OpenAI/Fireworks 付费 key 未真跑，与 gpt-researcher 二选一；JLSteenwyk/iris：294★/MIT，17 个科学可视化 skill 审查干净、独立样例导出 SVG/PDF 成功，但未跑上游脚本、依赖重偏科研，只取 iris+colorblind-friendly 子集；awesome-claude-corporate-skills：166 个岗位 skill 顶层 MIT，但子集许可证混杂——docx/pdf/pptx/xlsx 明标 Proprietary、twitter-algorithm-optimizer 为 AGPL-3.0、多件无 license 字段，整包不可默认勾只挑 Custom 纯提示词子集；liyupi/yupi-skill：470★/MIT 纯提示词，作者本人蒸馏但要求第一人称冒充且内置自有产品引流，粉丝/求职者可选、使用须标注 AI 模拟；mediwise-health-suite：44★/MIT，默认本地 SQLite、免责声明强不诊断不用药，但可选云视觉/后端会外发完整病历乃至全部健康记录，健康类从严默认关云端、备份加密）。新增选装页 docs/index.html（筛选/勾选/复制安装指令/下载安装包与安装脚本），GitHub Pages 开启后即公开选装页。
+- 累计 137 条、已实测 108/137（79%）；商业管理 5/8、数据研究 5/8、生活服务 4/7。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表/选装页同步。无 fail 删除。
+
 ## v0.3.7 · 2026-12-28
 - P1 实测推进：新测 6 条，pass 1（meeting-minutes（github/awesome-copilot）：MIT 核实、社区贡献非官方出品，只取单个 SKILL.md 无脚本/联网/凭证，中文合成周会素材按 12 节 schema 产纪要且行动项含 Owner+Due+验收，默认勾；坑：不做转写、小会偏重宜 concise、英文/UTC 需本地化）、conditional 5（awesome-social-media-skills：CC0 仅覆盖目录本身，444 条中 124 条无许可证，选型目录可选默认不勾、收录≠免审查，维护脚本读 gh token 勿跑；university-teacher-skills：根 MIT 仅覆盖原创，ibook-skills 7 目录无许可证未授权收录、thinking-toolkit CC BY-NC-SA 禁商用，整包不可商用分发、只装课件子集，脚本未真跑；imagegen-skills：MIT 纯 Markdown 零风险，但强依赖生图模型、无模型零产出，中文文字渲染不保证，未冒充出图；Aider-AI/aider：Apache-2.0 独立工具非 skill，须自备模型 API、重依赖、遥测未核实，进阶可选；gotalab/cc-sdd：MIT 规格驱动包，流程偏重小项目不划算，未真跑 dry-run）。
 - 累计 137 条、已实测 102/137（74%）；传媒运营 8/8、设计创意 7/7、编程开发 7/7 全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。

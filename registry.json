@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.7",
+ "pack_version": "0.3.8",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1021,7 +1021,7 @@
   {
    "industry": "商业管理",
    "entries": 8,
-   "tested": 3,
+   "tested": 5,
    "pack": "packs/商业管理.md"
   },
   {
@@ -1069,13 +1069,13 @@
   {
    "industry": "数据研究",
    "entries": 8,
-   "tested": 3,
+   "tested": 5,
    "pack": "packs/数据研究.md"
   },
   {
    "industry": "生活服务",
    "entries": 7,
-   "tested": 2,
+   "tested": 4,
    "pack": "packs/生活服务.md"
   }
  ],
@@ -1091,17 +1091,18 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 102,
-  "tested_ratio": "74%",
+  "tested": 108,
+  "tested_ratio": "79%",
   "new_tested_v033": 4,
-  "pass": 34,
-  "conditional": 56,
+  "pass": 35,
+  "conditional": 61,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
   "new_tested_v035": 6,
   "new_tested_v036": 6,
-  "new_tested_v037": 6
+  "new_tested_v037": 6,
+  "new_tested_v038": 6
  },
  "tested_entries": [
   {
@@ -1715,6 +1716,42 @@
    "industry": "编程开发",
    "verdict": "conditional",
    "score": 68
+  },
+  {
+   "name": "dzhng/deep-research",
+   "industry": "数据研究",
+   "verdict": "conditional",
+   "score": 72
+  },
+  {
+   "name": "JLSteenwyk/iris",
+   "industry": "数据研究",
+   "verdict": "conditional",
+   "score": 57
+  },
+  {
+   "name": "awesome-claude-corporate-skills",
+   "industry": "商业管理",
+   "verdict": "conditional",
+   "score": 59
+  },
+  {
+   "name": "claude-skill-management-consultant-B1",
+   "industry": "商业管理",
+   "verdict": "pass",
+   "score": 66
+  },
+  {
+   "name": "liyupi/yupi-skill",
+   "industry": "生活服务",
+   "verdict": "conditional",
+   "score": 62
+  },
+  {
+   "name": "mediwise-health-suite（家庭健康管理）",
+   "industry": "生活服务",
+   "verdict": "conditional",
+   "score": 61
   }
  ]
 }
