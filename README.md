@@ -7,10 +7,32 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.2.0)
+## 现在有什么 / What's inside (v0.3.0 · 16 行业 · 134 条 · 已实测 12)
 
-- **通用必装包 General Essentials**：实测三件默认勾选 + 强候选未实测（find-skills / skill-creator / Anthropic 文档四件套 / planning-with-files / 方法论三选一 / frontend-design / agent-browser 等，官方/高星大家都需要的，默认不勾、测过才升级）。Tested essentials pre-checked, plus strong untested candidates (official/high-star, unchecked until tested).
-- **短视频创作者包 Short-Video Creator Pack**（旗舰 / flagship）：12 个实测热档真跑过 + 13 个强候选未实测（Remotion/GSAP 官方、Cinetic、HyperFrames、video-use、WhisperX、auto-editor、edge-tts、MoneyPrinterTurbo、yt-dlp 等）；进阶区本体待部署不冒充，冷档装过又弃理由写明。12 tested in daily use + 13 strong untested candidates; advanced/cold honestly labeled.
+| 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
+|---|---|---|---|
+| 通用必装 General | 12 | 0 | [packs/通用必装.md](packs/通用必装.md) |
+| 视频制作 Video | 21 | 9 | [packs/短视频创作者.md](packs/短视频创作者.md) |
+| 传媒运营 Media Ops | 8 | 2 | [packs/传媒运营.md](packs/传媒运营.md) |
+| 课程讲解 Teaching | 8 | 0 | [packs/课程讲解.md](packs/课程讲解.md) |
+| 写作出版 Writing | 6 | 0 | [packs/写作出版.md](packs/写作出版.md) |
+| 商家电商 E-commerce | 5 | 0 | [packs/商家电商.md](packs/商家电商.md) |
+| 商业管理 Business | 8 | 0 | [packs/商业管理.md](packs/商业管理.md) |
+| 法律合规 Legal | 7 | 0 | [packs/法律合规.md](packs/法律合规.md) |
+| 地产家居 Real Estate & Home | 8 | 0 | [packs/地产家居.md](packs/地产家居.md) |
+| 金融财务 Finance | 8 | 0 | [packs/金融财务.md](packs/金融财务.md) |
+| 办公效率 Office | 4 | 0 | [packs/办公效率.md](packs/办公效率.md) |
+| 设计创意 Design | 7 | 1 | [packs/设计创意.md](packs/设计创意.md) |
+| 3D与游戏 3D & Games | 10 | 0 | [packs/3D与游戏.md](packs/3D与游戏.md) |
+| 编程开发 Coding | 7 | 0 | [packs/编程开发.md](packs/编程开发.md) |
+| 数据研究 Data & Research | 8 | 0 | [packs/数据研究.md](packs/数据研究.md) |
+| 生活服务 Life | 7 | 0 | [packs/生活服务.md](packs/生活服务.md) |
+
+旗舰是短视频创作者包（12 个实测热档真在用）；其余行业以强候选·未实测为主，默认不勾，测过才升级——不拿收录数量冒充实测。办公效率目前 4 条，如实标注不凑数。
+Flagship is the Short-Video Creator pack (12 tested in daily use); other industries are mostly strong untested candidates, unchecked until tested — volume never fakes verification.
+
+**评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。
+Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
 
 ## 怎么用 / How to use
 
@@ -34,9 +56,9 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 
 ## 路线 / Roadmap
 
-通用包 + 创作者包先行，后续按行业逐个加包（作家/商家/3D/游戏/办公……），每个新包先下载实测、给出意见，再更新进包。日常跟踪机制见 `docs/跟踪与测试机制.md`，候选队列见 `docs/测试队列.md`。
+16 行业候选已全覆盖（v0.3.0）。下一步不按我们拍脑袋排：**推广后按评论区身份票数排实测顺序**——你在评论区报身份（「我是做电商的」「我是老师」），票高的行业先逐个下载实测、升级推荐，办公效率等薄弱包优先补齐。
 
-General + Creator packs first; industry packs follow one by one (writers / merchants / 3D / games / office…), each downloaded, tested, and judged before entering the pack. See `docs/跟踪与测试机制.md` for the tracking mechanism and `docs/测试队列.md` for the test queue.
+All 16 industries covered (v0.3.0). Next, testing order is set by you: **comment your trade, and the most-voted industries get tested and upgraded first.**
 
 ## 许可证 / License
 
