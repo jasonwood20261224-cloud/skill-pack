@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.11",
+ "pack_version": "0.3.12",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1003,7 +1003,7 @@
   {
    "industry": "课程讲解",
    "entries": 8,
-   "tested": 7,
+   "tested": 8,
    "pack": "packs/课程讲解.md"
   },
   {
@@ -1015,7 +1015,7 @@
   {
    "industry": "商家电商",
    "entries": 5,
-   "tested": 4,
+   "tested": 5,
    "pack": "packs/商家电商.md"
   },
   {
@@ -1033,19 +1033,19 @@
   {
    "industry": "地产家居",
    "entries": 8,
-   "tested": 7,
+   "tested": 8,
    "pack": "packs/地产家居.md"
   },
   {
    "industry": "金融财务",
    "entries": 8,
-   "tested": 7,
+   "tested": 8,
    "pack": "packs/金融财务.md"
   },
   {
    "industry": "办公效率",
    "entries": 7,
-   "tested": 5,
+   "tested": 6,
    "pack": "packs/办公效率.md"
   },
   {
@@ -1075,7 +1075,7 @@
   {
    "industry": "生活服务",
    "entries": 7,
-   "tested": 6,
+   "tested": 7,
    "pack": "packs/生活服务.md"
   }
  ],
@@ -1091,11 +1091,11 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 126,
-  "tested_ratio": "92%",
+  "tested": 132,
+  "tested_ratio": "96%",
   "new_tested_v033": 4,
-  "pass": 39,
-  "conditional": 75,
+  "pass": 40,
+  "conditional": 80,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
@@ -1105,7 +1105,8 @@
   "new_tested_v038": 6,
   "new_tested_v039": 6,
   "new_tested_v0310": 6,
-  "new_tested_v0311": 6
+  "new_tested_v0311": 6,
+  "new_tested_v0312": 6
  },
  "tested_entries": [
   {
@@ -1863,6 +1864,42 @@
    "industry": "地产家居",
    "verdict": "conditional",
    "score": 60
+  },
+  {
+   "name": "MeltFlexDevs/skills",
+   "industry": "地产家居",
+   "verdict": "conditional",
+   "score": 54
+  },
+  {
+   "name": "agentii-ai/agentii-investment-intelligence",
+   "industry": "金融财务",
+   "verdict": "conditional",
+   "score": 60
+  },
+  {
+   "name": "skywain/trip-planner-skill",
+   "industry": "生活服务",
+   "verdict": "pass",
+   "score": 68
+  },
+  {
+   "name": "Shopify/agent-skills",
+   "industry": "商家电商",
+   "verdict": "conditional",
+   "score": 44
+  },
+  {
+   "name": "openai/plugins",
+   "industry": "办公效率",
+   "verdict": "conditional",
+   "score": 58
+  },
+  {
+   "name": "dashi-ppt-skill",
+   "industry": "课程讲解",
+   "verdict": "conditional",
+   "score": 56
   }
  ]
 }
