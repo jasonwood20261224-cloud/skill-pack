@@ -46,3 +46,5 @@ lemo-opuscar、hallmark、anything2explainer（非商用）、grok_x_search、mo
 通用：G6 find-skills / G7 skill-creator / G3' Anthropic文档四件套 / G8 planning-with-files / G9 方法论三选一（superpowers·mattpocock·addyosmani）/ G10 frontend-design（与G2二选一）/ G4' agent-browser / G11 mcp-builder·webapp-testing（进阶）/ G12 claude-mem（可选）。详情见 `packs/通用必装.md`。
 创作者：13 Remotion官方 / 14 GSAP官方 / 15 Cinetic / 16 HyperFrames（冷档翻案）/ 17 video-use / 18 WhisperX / 19 auto-editor / 20 edge-tts（商用风险）/ 21 MoneyPrinterTurbo / 22 yt-dlp / 23 instagram-agent-skill / 24 canvas-design+rembg / 25 CosyVoice（进阶）。详情见 `packs/短视频创作者.md`。
 回复「试装 G7 15 19」即按强候选流程逐个审查试装并给验证任务；不回复则只进测试队列排期实测。
+
+课程讲解：K1 官方pptx / K2 notebooklm-py / K3 academic-pptx / K4 video-podcast-maker / K5 universal-examprep / K6 anything-to-course / K7 university-teacher-skills（均为强候选·未实测默认不勾）；K8 dashi-ppt-skill 为 AGPL 条件区不可勾。详情见 `packs/课程讲解.md`。

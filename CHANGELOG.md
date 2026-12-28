@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.2.1 · 2026-12-28
+- 新增课程讲解包（`packs/课程讲解.md`）：8 条强候选·未实测（官方 pptx、notebooklm-py、academic-pptx、video-podcast-maker、universal-examprep、anything-to-course、university-teacher-skills，及 AGPL 条件区 dashi-ppt-skill），星数/许可证已核实（快照 2026-12-28），默认不勾、预评分封顶 69，实测后升级。
+
 ## v0.2.0 · 2026-12-28
 - 选型口径升级：不再只参照维护者个人装机，按官方出品/高星高安装量（大家都需要的）扩充强候选池，实测决定默认勾选；强候选未实测默认不勾，勾选=审查后试装+验证。
 - 通用包：新增 find-skills、skill-creator、Anthropic 文档四件套、planning-with-files、方法论三选一（superpowers/mattpocock/addyosmani）、frontend-design、agent-browser、mcp-builder/webapp-testing、claude-mem 等强候选（星数快照 2026-12-28）。
