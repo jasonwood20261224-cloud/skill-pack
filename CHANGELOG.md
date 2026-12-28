@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.3 · 2026-12-28
+- 新实测 4 条 P0，均为 conditional（默认不勾、缺什么写清）：superpowers（非代码小任务过度流程化）、mattpocock/skills（较轻，非代码只挑子集）、HyperFrames（审查通过未实跑渲染，待获准环境补 HTML→MP4）、video-use（核心转写硬依赖 ElevenLabs 付费 key 且音频上云，本地调色部分实测通过）。
+- 办公效率补齐 4→7 条：新增 larksuite/cli（飞书官方，MIT）、googleworkspace/cli (gws)（Apache-2.0）、meeting-minutes（MIT）三条强候选·未实测，预评分封顶 69、默认不勾；16 行业现全部 ≥5 条。
+- 累计 137 条、已实测 77/137（56%）；CATALOG/README/registry/公开评分表同步。无 fail 删除。
+
 ## v0.3.2 · 2026-12-28
 - 六线并行实测 61 个新条目（pass 31 / conditional 30 / fail 0），累计已实测 73/134（54%），16 行业每行都有实测。pass 升级默认勾，conditional 标条件实测并写清缺什么、默认不勾，未测继续预评分封顶 69；淘汰区机制保留，本轮无 fail 删除。
 - 关键坑：edge-tts 代码许可不授予微软声音/服务权利，商用变现无授权，应改 Azure AI Speech 或取得书面授权；eCommerce-Skills 深度薄且引流自家工具，明确降级只作清单参考、不作主力；notebooklm-py 需 Google 凭证走非官方 API；WhisperX/CosyVoice/auto-editor/Cinetic 审查通过但依赖/GPU 未实跑，标条件实测不冒充跑通。
