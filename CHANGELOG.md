@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.4 · 2026-12-28
+- P0 清零：新实测最后 7 条 P0，均为 conditional（默认不勾、缺什么写清）：Anthropic 文档四件套（四文件夹 LICENSE 逐个核实 Apache-2.0，自写样例四格式造+回读跑通，上游 validate/recalc 脚本未实跑、依赖需自装）、Remotion 官方 skills（仓库仍无 LICENSE、本体自有许可证，团队商用需付费 Company License）、Claude-Code-Game-Studios（MIT，hooks 面大、强绑定 Claude Code）、blender-skills×2（均 MIT，本机无 Blender 未建模渲染；arjun988 版 meshy-3d 子项需付费 key）、opengame（Apache-2.0，大型 monorepo 需 LFS+Studio+MCP）、scenario-labs/skills（MIT 但核心依赖 Scenario 账号与 Creative Units 计费）。
+- 累计 137 条、已实测 84/137（61%）；16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
+
 ## v0.3.3 · 2026-12-28
 - 新实测 4 条 P0，均为 conditional（默认不勾、缺什么写清）：superpowers（非代码小任务过度流程化）、mattpocock/skills（较轻，非代码只挑子集）、HyperFrames（审查通过未实跑渲染，待获准环境补 HTML→MP4）、video-use（核心转写硬依赖 ElevenLabs 付费 key 且音频上云，本地调色部分实测通过）。
 - 办公效率补齐 4→7 条：新增 larksuite/cli（飞书官方，MIT）、googleworkspace/cli (gws)（Apache-2.0）、meeting-minutes（MIT）三条强候选·未实测，预评分封顶 69、默认不勾；16 行业现全部 ≥5 条。
