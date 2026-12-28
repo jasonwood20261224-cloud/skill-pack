@@ -31,7 +31,7 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 旗舰是短视频创作者包（12 个实测热档真在用）；其余行业以强候选·未实测为主，默认不勾，测过才升级——不拿收录数量冒充实测。办公效率目前 4 条，如实标注不凑数。
 Flagship is the Short-Video Creator pack (12 tested in daily use); other industries are mostly strong untested candidates, unchecked until tested — volume never fakes verification.
 
-**评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。
+**评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
 
 ## 怎么用 / How to use
