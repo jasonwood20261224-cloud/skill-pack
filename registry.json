@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.8",
+ "pack_version": "0.3.9",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1027,19 +1027,19 @@
   {
    "industry": "法律合规",
    "entries": 7,
-   "tested": 3,
+   "tested": 5,
    "pack": "packs/法律合规.md"
   },
   {
    "industry": "地产家居",
    "entries": 8,
-   "tested": 4,
+   "tested": 6,
    "pack": "packs/地产家居.md"
   },
   {
    "industry": "金融财务",
    "entries": 8,
-   "tested": 5,
+   "tested": 7,
    "pack": "packs/金融财务.md"
   },
   {
@@ -1091,18 +1091,19 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 108,
-  "tested_ratio": "79%",
+  "tested": 114,
+  "tested_ratio": "83%",
   "new_tested_v033": 4,
-  "pass": 35,
-  "conditional": 61,
+  "pass": 37,
+  "conditional": 65,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
   "new_tested_v035": 6,
   "new_tested_v036": 6,
   "new_tested_v037": 6,
-  "new_tested_v038": 6
+  "new_tested_v038": 6,
+  "new_tested_v039": 6
  },
  "tested_entries": [
   {
@@ -1752,6 +1753,42 @@
    "industry": "生活服务",
    "verdict": "conditional",
    "score": 61
+  },
+  {
+   "name": "master-claude-for-legal",
+   "industry": "法律合规",
+   "verdict": "conditional",
+   "score": 56
+  },
+  {
+   "name": "deslop",
+   "industry": "法律合规",
+   "verdict": "pass",
+   "score": 71
+  },
+  {
+   "name": "luyou666/china-housing-forecast-lite-skill",
+   "industry": "地产家居",
+   "verdict": "conditional",
+   "score": 54
+  },
+  {
+   "name": "miron-tech/realtor-claude-skills",
+   "industry": "地产家居",
+   "verdict": "conditional",
+   "score": 58
+  },
+  {
+   "name": "gadicc/yahoo-finance2",
+   "industry": "金融财务",
+   "verdict": "pass",
+   "score": 69
+  },
+  {
+   "name": "Geeksfino/finskills",
+   "industry": "金融财务",
+   "verdict": "conditional",
+   "score": 59
   }
  ]
 }
