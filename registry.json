@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.9",
+ "pack_version": "0.3.10",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1009,7 +1009,7 @@
   {
    "industry": "写作出版",
    "entries": 6,
-   "tested": 4,
+   "tested": 6,
    "pack": "packs/写作出版.md"
   },
   {
@@ -1021,7 +1021,7 @@
   {
    "industry": "商业管理",
    "entries": 8,
-   "tested": 5,
+   "tested": 7,
    "pack": "packs/商业管理.md"
   },
   {
@@ -1075,7 +1075,7 @@
   {
    "industry": "生活服务",
    "entries": 7,
-   "tested": 4,
+   "tested": 6,
    "pack": "packs/生活服务.md"
   }
  ],
@@ -1091,11 +1091,11 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 114,
-  "tested_ratio": "83%",
+  "tested": 120,
+  "tested_ratio": "88%",
   "new_tested_v033": 4,
   "pass": 37,
-  "conditional": 65,
+  "conditional": 71,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
@@ -1103,7 +1103,8 @@
   "new_tested_v036": 6,
   "new_tested_v037": 6,
   "new_tested_v038": 6,
-  "new_tested_v039": 6
+  "new_tested_v039": 6,
+  "new_tested_v0310": 6
  },
  "tested_entries": [
   {
@@ -1789,6 +1790,42 @@
    "industry": "金融财务",
    "verdict": "conditional",
    "score": 59
+  },
+  {
+   "name": "academic-research-skills",
+   "industry": "写作出版",
+   "verdict": "conditional",
+   "score": 62
+  },
+  {
+   "name": "webnovel-writer",
+   "industry": "写作出版",
+   "verdict": "conditional",
+   "score": 62
+  },
+  {
+   "name": "hr-skills",
+   "industry": "商业管理",
+   "verdict": "conditional",
+   "score": 58
+  },
+  {
+   "name": "closer-skill",
+   "industry": "商业管理",
+   "verdict": "conditional",
+   "score": 60
+  },
+  {
+   "name": "home-box-ops（家庭服务器运维）",
+   "industry": "生活服务",
+   "verdict": "conditional",
+   "score": 61
+  },
+  {
+   "name": "claude-skill-garden（园艺种植日历）",
+   "industry": "生活服务",
+   "verdict": "conditional",
+   "score": 54
   }
  ]
 }

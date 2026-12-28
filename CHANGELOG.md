@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.10 · 2026-12-28
+- P1/条件实测推进：新测 6 条均 conditional（默认不勾、缺什么写清），无 pass、无 fail 删除。写作：academic-research-skills（62,019★，LICENSE 实读 CC BY-NC 4.0 非商用，10 阶段学术流水线方法论样例机器核查 8/8 过，进条件区；537 脚本仅静态审查未实跑）、webnovel-writer（8,299★，GPL-3.0 强 copyleft 分发须开源，中文网文 init→plan→write 样例核查 9/9 过，进条件区；226 脚本未实跑）。商业：hr-skills（约104★/MIT，JD 样例要点达标，但英文+美/越合规框架无中国劳动法社保、整包 bun monorepo 体量大，须抽子 skill 本地化）、closer-skill（199★/MIT，虚构线索缺口评分与逐封批准规则核查通过，但强绑 Gmail/Calendar/Meet、冷邮件 CAN-SPAM 框架需按国内个保法/广告法本地化，脚本未真跑）。生活：home-box-ops（26★/MIT，运维护栏成体系只读审查核实，但需自有家庭服务器硬件+root、SSH 模板关 host key 校验、含代理/影视等合规敏感模块，标可选/进阶）、claude-skill-garden（11★/MIT，虚构霜冻日种植日期核算通过，但欧美温带定位、无霜地区不适用、需本地化）。
+- 累计 137 条、已实测 120/137（88%）；写作出版 6/6、商业管理 7/8、生活服务 6/7 全测或近全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表/选装页同步。未测剩 17 条。
+
 ## v0.3.9 · 2026-12-28
 - P1 实测推进：新测 6 条，pass 2（deslop：30★/MIT 实读，纯 Markdown 单文件零脚本，虚构租赁条款 65 词→41 词、shall/and-or/provided that 机器核查全消除且 indemnify/gross negligence 术语保留，英文法律写作默认勾，中文不适用、改写须律师确认语义；gadicc/yahoo-finance2：826★/MIT，非官方 Yahoo 接口免凭证无付费 API，沙盒 npm 装 v4.1.0 真跑 quote('AAPL') 返回 345.67 USD/NasdaqGS/CLOSED，默认勾，坑为非官方限流/改版/新鲜度不保证、不构成投资建议、需 Node≥22 服务端）、conditional 4（master-claude-for-legal：85★/MIT 纯 Markdown 零脚本，虚构 NDA 分诊 RED/ESCALATE 完整，但强绑 Claude Cowork+Anthropic legal plugin+商业版、默认 playbook 占位须定制；luyou666/china-housing-forecast-lite-skill：25★/MIT 纯 Markdown 含免责，虚构数据框架完整（Data Gap/自住投资分离/Bear Case/低置信度），但维护薄、预测误用与虚假精确风险；miron-tech/realtor-claude-skills：21★/MIT 12 个海外经纪技能，手动输入可产英文营销/跟进骨架，完整体验需付费 Claude+Perplexity/Firecrawl key 且美国 MLS 语境国内难用；Geeksfino/finskills：295★/Apache-2.0，30 个金融 skill，真跑 macro_data.py --rates 返回 FRED 联邦基金利率 latest 3.88，但 yfinance/akshare 重依赖未装、选股/组合结论未逐个验证须专业复核、CN 安装路径与实际不符）。
 - 累计 137 条、已实测 114/137（83%）；法律合规 5/7、地产家居 6/8、金融财务 7/8。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表/选装页同步。无 fail 删除。
