@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.5",
+ "pack_version": "0.3.6",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -991,19 +991,19 @@
   {
    "industry": "视频制作",
    "entries": 21,
-   "tested": 20,
+   "tested": 21,
    "pack": "packs/短视频创作者.md"
   },
   {
    "industry": "传媒运营",
    "entries": 8,
-   "tested": 6,
+   "tested": 7,
    "pack": "packs/传媒运营.md"
   },
   {
    "industry": "课程讲解",
    "entries": 8,
-   "tested": 4,
+   "tested": 6,
    "pack": "packs/课程讲解.md"
   },
   {
@@ -1045,7 +1045,7 @@
   {
    "industry": "办公效率",
    "entries": 7,
-   "tested": 2,
+   "tested": 4,
    "pack": "packs/办公效率.md"
   },
   {
@@ -1091,15 +1091,16 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 90,
-  "tested_ratio": "65%",
+  "tested": 96,
+  "tested_ratio": "70%",
   "new_tested_v033": 4,
   "pass": 33,
-  "conditional": 45,
+  "conditional": 51,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
-  "new_tested_v035": 6
+  "new_tested_v035": 6,
+  "new_tested_v036": 6
  },
  "tested_entries": [
   {
@@ -1641,6 +1642,42 @@
    "industry": "视频制作",
    "verdict": "conditional",
    "score": 80
+  },
+  {
+   "name": "MoneyPrinterTurbo",
+   "industry": "视频制作",
+   "verdict": "conditional",
+   "score": 77
+  },
+  {
+   "name": "instagram-agent-skill",
+   "industry": "传媒运营",
+   "verdict": "conditional",
+   "score": 66
+  },
+  {
+   "name": "universal-examprep-skill",
+   "industry": "课程讲解",
+   "verdict": "conditional",
+   "score": 63
+  },
+  {
+   "name": "anything-to-course",
+   "industry": "课程讲解",
+   "verdict": "conditional",
+   "score": 58
+  },
+  {
+   "name": "larksuite/cli（飞书官方）",
+   "industry": "办公效率",
+   "verdict": "conditional",
+   "score": 74
+  },
+  {
+   "name": "googleworkspace/cli (gws)",
+   "industry": "办公效率",
+   "verdict": "conditional",
+   "score": 75
   }
  ]
 }

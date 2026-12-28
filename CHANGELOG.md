@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.6 · 2026-12-28
+- P1 实测推进：新测 6 条，均 conditional（MoneyPrinterTurbo：MIT 核实，整套应用非轻量 skill，默认 Pexels+Moonshot 但 101 个 key 字段全空、开箱无法成片，须自配 LLM+素材 key，config 默认监听 0.0.0.0 且 api_key 为空、自带背景音乐未见单独授权说明，进阶可选不勾；instagram-agent-skill：MIT，13 个提示词 skill+5 个纯本地工具审查无联网/凭证，英文 hook 样例自检通过，但全英文 IG 语境、hook 评分挑赢家 AUC 仅 0.56，做海外 IG 才可选；universal-examprep-skill：MIT 中文临考教练，只装 skills/universal-exam-cram-coach 子文件夹，无-Python 回退流程真讲一题自检全对，coach.py 本体未运行待补测；anything-to-course：MIT 纯 Markdown 零风险，真转中文微课程自检全对，低星英文、状态维护靠 agent 自觉，可选手动启用；larksuite/cli（飞书官方）：官方 MIT，25 个 skills 抽查质量高、二进制 SHA256 校验、凭证存密钥链，缺飞书账号未真跑读写，默认随 API 发送 OS+硬件型号风控信号可关；googleworkspace/cli (gws)：Apache-2.0 社区项目非 Google 官方，官方 gwscli 已发布须先对比，未到 1.0、需自建 GCP+OAuth 且未验证应用 scope 上限约 25 而 recommended 85+ 必失败，国内无镜像回退）。
+- 累计 137 条、已实测 96/137（70%）；视频制作 21/21 全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
+
 ## v0.3.5 · 2026-12-28
 - P1 实测推进：新测 6 条，pass 2（webapp-testing 静态+动态两条路真跑通、默认勾；addyosmani/agent-skills 方法论样本真跑通、精选子集可选不全勾）、conditional 4（mcp-builder：Python 指南未跟上 mcp SDK v2，照抄 FastMCP 导入必报错，须钉 mcp<2，evaluation 需付费 key 未验；agent-browser：postinstall 下载二进制/Chrome，未硬装真跑；yt-dlp：源码 Unlicense 但二进制含 GPLv3+，合规红线只下自有/授权内容，未真跑下载；canvas-design+rembg：封面样例真产出，rembg 默认模型 bria-rmbg 商用需付费协议、须显式指定 u2net/birefnet，抠图未真跑）。
 - 累计 137 条、已实测 90/137（65%）；16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
