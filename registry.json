@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.6",
+ "pack_version": "0.3.7",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -997,13 +997,13 @@
   {
    "industry": "传媒运营",
    "entries": 8,
-   "tested": 7,
+   "tested": 8,
    "pack": "packs/传媒运营.md"
   },
   {
    "industry": "课程讲解",
    "entries": 8,
-   "tested": 6,
+   "tested": 7,
    "pack": "packs/课程讲解.md"
   },
   {
@@ -1045,13 +1045,13 @@
   {
    "industry": "办公效率",
    "entries": 7,
-   "tested": 4,
+   "tested": 5,
    "pack": "packs/办公效率.md"
   },
   {
    "industry": "设计创意",
    "entries": 7,
-   "tested": 6,
+   "tested": 7,
    "pack": "packs/设计创意.md"
   },
   {
@@ -1063,7 +1063,7 @@
   {
    "industry": "编程开发",
    "entries": 7,
-   "tested": 5,
+   "tested": 7,
    "pack": "packs/编程开发.md"
   },
   {
@@ -1091,16 +1091,17 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 96,
-  "tested_ratio": "70%",
+  "tested": 102,
+  "tested_ratio": "74%",
   "new_tested_v033": 4,
-  "pass": 33,
-  "conditional": 51,
+  "pass": 34,
+  "conditional": 56,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
   "new_tested_v035": 6,
-  "new_tested_v036": 6
+  "new_tested_v036": 6,
+  "new_tested_v037": 6
  },
  "tested_entries": [
   {
@@ -1678,6 +1679,42 @@
    "industry": "办公效率",
    "verdict": "conditional",
    "score": 75
+  },
+  {
+   "name": "meeting-minutes（github/awesome-copilot）",
+   "industry": "办公效率",
+   "verdict": "pass",
+   "score": 82
+  },
+  {
+   "name": "awesome-social-media-skills",
+   "industry": "传媒运营",
+   "verdict": "conditional",
+   "score": 52
+  },
+  {
+   "name": "university-teacher-skills",
+   "industry": "课程讲解",
+   "verdict": "conditional",
+   "score": 61
+  },
+  {
+   "name": "imagegen-skills",
+   "industry": "设计创意",
+   "verdict": "conditional",
+   "score": 59
+  },
+  {
+   "name": "Aider-AI/aider",
+   "industry": "编程开发",
+   "verdict": "conditional",
+   "score": 74
+  },
+  {
+   "name": "gotalab/cc-sdd",
+   "industry": "编程开发",
+   "verdict": "conditional",
+   "score": 68
   }
  ]
 }

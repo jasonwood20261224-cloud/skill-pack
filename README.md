@@ -7,7 +7,7 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.6 · 16 行业 · 137 条 · 已实测 96/137（70%）)
+## 现在有什么 / What's inside (v0.3.7 · 16 行业 · 137 条 · 已实测 102/137（74%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
@@ -28,8 +28,8 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 数据研究 Data & Research | 8 | 3 | [packs/数据研究.md](packs/数据研究.md) |
 | 生活服务 Life | 7 | 2 | [packs/生活服务.md](packs/生活服务.md) |
 
-v0.3.6 新实测 6 条 P1（MoneyPrinterTurbo、instagram-agent-skill、universal-examprep-skill、anything-to-course、larksuite/cli（飞书官方）、googleworkspace/cli (gws)，均 conditional 并写清缺什么：MoneyPrinterTurbo 开箱 101 个 key 字段全空须自配 LLM+素材 key、gws 非官方且官方 gwscli 已出须先对比、飞书/gws 均缺账号未真跑读写）；累计 137 条、已实测 96/137（70%）：pass 才默认勾，conditional 默认不勾，未测标预评分。
-v0.3.6 tested 6 more P1 entries (all conditional, gaps stated). 96/137 (70%) tested overall. Only passes are pre-checked; untested stay provisional.
+v0.3.7 新实测 6 条 P1（meeting-minutes pass 默认勾；awesome-social-media-skills、university-teacher-skills、imagegen-skills、Aider-AI/aider、gotalab/cc-sdd 均 conditional 并写清缺什么：university-teacher 整包许可证大坑不可商用分发、aider 为独立工具需自备模型 API）；累计 137 条、已实测 102/137（74%）：pass 才默认勾，conditional 默认不勾，未测标预评分。
+v0.3.7 tested 6 more P1 entries (1 pass, 5 conditional, gaps stated). 102/137 (74%) tested overall. Only passes are pre-checked; untested stay provisional.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
@@ -56,9 +56,9 @@ Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomer
 
 ## 路线 / Roadmap
 
-16 行业候选已全覆盖、P0 全部测完、实测 70%（v0.3.6）。下一步不按我们拍脑袋排：**推广后按评论区身份票数排实测顺序**——你在评论区报身份（「我是做电商的」「我是老师」），票高的行业先逐个下载实测、升级推荐，办公效率等薄弱包优先补齐。
+16 行业候选已全覆盖、P0 全部测完、实测 74%（v0.3.7）。下一步不按我们拍脑袋排：**推广后按评论区身份票数排实测顺序**——你在评论区报身份（「我是做电商的」「我是老师」），票高的行业先逐个下载实测、升级推荐，办公效率等薄弱包优先补齐。
 
-All 16 industries covered, P0 queue cleared (v0.3.6). Next, testing order is set by you: **comment your trade, and the most-voted industries get tested and upgraded first.**
+All 16 industries covered, P0 queue cleared (v0.3.7). Next, testing order is set by you: **comment your trade, and the most-voted industries get tested and upgraded first.**
 
 ## 许可证 / License
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.7 · 2026-12-28
+- P1 实测推进：新测 6 条，pass 1（meeting-minutes（github/awesome-copilot）：MIT 核实、社区贡献非官方出品，只取单个 SKILL.md 无脚本/联网/凭证，中文合成周会素材按 12 节 schema 产纪要且行动项含 Owner+Due+验收，默认勾；坑：不做转写、小会偏重宜 concise、英文/UTC 需本地化）、conditional 5（awesome-social-media-skills：CC0 仅覆盖目录本身，444 条中 124 条无许可证，选型目录可选默认不勾、收录≠免审查，维护脚本读 gh token 勿跑；university-teacher-skills：根 MIT 仅覆盖原创，ibook-skills 7 目录无许可证未授权收录、thinking-toolkit CC BY-NC-SA 禁商用，整包不可商用分发、只装课件子集，脚本未真跑；imagegen-skills：MIT 纯 Markdown 零风险，但强依赖生图模型、无模型零产出，中文文字渲染不保证，未冒充出图；Aider-AI/aider：Apache-2.0 独立工具非 skill，须自备模型 API、重依赖、遥测未核实，进阶可选；gotalab/cc-sdd：MIT 规格驱动包，流程偏重小项目不划算，未真跑 dry-run）。
+- 累计 137 条、已实测 102/137（74%）；传媒运营 8/8、设计创意 7/7、编程开发 7/7 全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
+
 ## v0.3.6 · 2026-12-28
 - P1 实测推进：新测 6 条，均 conditional（MoneyPrinterTurbo：MIT 核实，整套应用非轻量 skill，默认 Pexels+Moonshot 但 101 个 key 字段全空、开箱无法成片，须自配 LLM+素材 key，config 默认监听 0.0.0.0 且 api_key 为空、自带背景音乐未见单独授权说明，进阶可选不勾；instagram-agent-skill：MIT，13 个提示词 skill+5 个纯本地工具审查无联网/凭证，英文 hook 样例自检通过，但全英文 IG 语境、hook 评分挑赢家 AUC 仅 0.56，做海外 IG 才可选；universal-examprep-skill：MIT 中文临考教练，只装 skills/universal-exam-cram-coach 子文件夹，无-Python 回退流程真讲一题自检全对，coach.py 本体未运行待补测；anything-to-course：MIT 纯 Markdown 零风险，真转中文微课程自检全对，低星英文、状态维护靠 agent 自觉，可选手动启用；larksuite/cli（飞书官方）：官方 MIT，25 个 skills 抽查质量高、二进制 SHA256 校验、凭证存密钥链，缺飞书账号未真跑读写，默认随 API 发送 OS+硬件型号风控信号可关；googleworkspace/cli (gws)：Apache-2.0 社区项目非 Google 官方，官方 gwscli 已发布须先对比，未到 1.0、需自建 GCP+OAuth 且未验证应用 scope 上限约 25 而 recommended 85+ 必失败，国内无镜像回退）。
 - 累计 137 条、已实测 96/137（70%）；视频制作 21/21 全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表同步。无 fail 删除。
