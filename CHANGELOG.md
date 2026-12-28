@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.11 · 2026-12-28
+- P1/条件实测推进：新测 6 条，pass 2、conditional 4、无 fail 删除。数据：xingtaxueshu/literature-review-skills（140★/MIT 实读，中文五阶段综述+source-integrity 反编造，虚构无文献样例提纲核查 4/4，默认勾；深学科 profile 仅新闻传播+情报学、v0.3 未系统评测）、caylent/tufte-data-viz（255★/MIT，只读工具声明、22 规则+11 库别含 ECharts，虚构销量图改版核查 7/7，默认勾；英文为主、serif 米白审美可能与国内大屏冲突）、tronghieu/agent-skills（146★/MIT，实为 19 skill 整包，只宜单装 data-scientist 子目录，整包脚本面过大含 subprocess/rmtree/socket，conditional）。三条上游脚本均因执行风险仅静态审查+合成样例，未冒充真跑。法律：Legal-Agent-Skills（8★/MIT，虚构 SaaS 条款双轴风险卡走通、免责硬底线，但 legal-research 需自备法律库 MCP Token 可能涉付费、Word 红线脚本未真跑，conditional）、refine-legal-chinese（31★，LICENSE 实读 CC BY-NC 4.0 非商用，纯 Markdown 零风险、改写语义保真，进条件区不可默认勾，商用须作者书面授权）。地产：charlesdove977/re-walkthrough-pro（199★/MIT，8 镜头分镜结构验证完整，但真跑强依赖 Apify token+Higgsfield 付费 credits 未真跑、仅支持美国 Zillow、抓取与房源照片再利用有条款/版权风险，国内默认不勾）。
+- 累计 137 条、已实测 126/137（92%）；数据研究 8/8、法律合规 7/7 全测，地产家居 7/8。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表/选装页同步。未测剩 11 条。
+
 ## v0.3.10 · 2026-12-28
 - P1/条件实测推进：新测 6 条均 conditional（默认不勾、缺什么写清），无 pass、无 fail 删除。写作：academic-research-skills（62,019★，LICENSE 实读 CC BY-NC 4.0 非商用，10 阶段学术流水线方法论样例机器核查 8/8 过，进条件区；537 脚本仅静态审查未实跑）、webnovel-writer（8,299★，GPL-3.0 强 copyleft 分发须开源，中文网文 init→plan→write 样例核查 9/9 过，进条件区；226 脚本未实跑）。商业：hr-skills（约104★/MIT，JD 样例要点达标，但英文+美/越合规框架无中国劳动法社保、整包 bun monorepo 体量大，须抽子 skill 本地化）、closer-skill（199★/MIT，虚构线索缺口评分与逐封批准规则核查通过，但强绑 Gmail/Calendar/Meet、冷邮件 CAN-SPAM 框架需按国内个保法/广告法本地化，脚本未真跑）。生活：home-box-ops（26★/MIT，运维护栏成体系只读审查核实，但需自有家庭服务器硬件+root、SSH 模板关 host key 校验、含代理/影视等合规敏感模块，标可选/进阶）、claude-skill-garden（11★/MIT，虚构霜冻日种植日期核算通过，但欧美温带定位、无霜地区不适用、需本地化）。
 - 累计 137 条、已实测 120/137（88%）；写作出版 6/6、商业管理 7/8、生活服务 6/7 全测或近全测。16 行业各 ≥5 条、每行业已实测 ≥2。CATALOG/README/registry/公开评分表/选装页同步。未测剩 17 条。

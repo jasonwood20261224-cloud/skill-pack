@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.10",
+ "pack_version": "0.3.11",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1027,13 +1027,13 @@
   {
    "industry": "法律合规",
    "entries": 7,
-   "tested": 5,
+   "tested": 7,
    "pack": "packs/法律合规.md"
   },
   {
    "industry": "地产家居",
    "entries": 8,
-   "tested": 6,
+   "tested": 7,
    "pack": "packs/地产家居.md"
   },
   {
@@ -1069,7 +1069,7 @@
   {
    "industry": "数据研究",
    "entries": 8,
-   "tested": 5,
+   "tested": 8,
    "pack": "packs/数据研究.md"
   },
   {
@@ -1091,11 +1091,11 @@
  },
  "tested_summary": {
   "total": 137,
-  "tested": 120,
-  "tested_ratio": "88%",
+  "tested": 126,
+  "tested_ratio": "92%",
   "new_tested_v033": 4,
-  "pass": 37,
-  "conditional": 71,
+  "pass": 39,
+  "conditional": 75,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
@@ -1104,7 +1104,8 @@
   "new_tested_v037": 6,
   "new_tested_v038": 6,
   "new_tested_v039": 6,
-  "new_tested_v0310": 6
+  "new_tested_v0310": 6,
+  "new_tested_v0311": 6
  },
  "tested_entries": [
   {
@@ -1826,6 +1827,42 @@
    "industry": "生活服务",
    "verdict": "conditional",
    "score": 54
+  },
+  {
+   "name": "xingtaxueshu/literature-review-skills",
+   "industry": "数据研究",
+   "verdict": "pass",
+   "score": 65
+  },
+  {
+   "name": "caylent/tufte-data-viz",
+   "industry": "数据研究",
+   "verdict": "pass",
+   "score": 66
+  },
+  {
+   "name": "tronghieu/agent-skills",
+   "industry": "数据研究",
+   "verdict": "conditional",
+   "score": 55
+  },
+  {
+   "name": "Legal-Agent-Skills",
+   "industry": "法律合规",
+   "verdict": "conditional",
+   "score": 54
+  },
+  {
+   "name": "refine-legal-chinese（法言法语）",
+   "industry": "法律合规",
+   "verdict": "conditional",
+   "score": 41
+  },
+  {
+   "name": "charlesdove977/re-walkthrough-pro",
+   "industry": "地产家居",
+   "verdict": "conditional",
+   "score": 60
   }
  ]
 }
