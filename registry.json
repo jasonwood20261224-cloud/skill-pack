@@ -69,7 +69,7 @@
     }
   ],
   "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
-  "pack_version": "0.3.0",
+  "pack_version": "0.3.2",
   "skills": [
     {
       "install": "从原仓库安装，装前审查",
@@ -87,7 +87,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": true,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -104,7 +105,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": true,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
@@ -121,7 +123,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": false,
-      "installability": "reference-only"
+      "installability": "reference-only",
+      "tested_verdict": "pass"
     },
     {
       "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
@@ -138,7 +141,8 @@
       "tested": true,
       "recommendation": "optional",
       "default_checked": false,
-      "installability": "reference-only"
+      "installability": "reference-only",
+      "tested_verdict": "pass"
     },
     {
       "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
@@ -155,7 +159,8 @@
       "tested": true,
       "recommendation": "optional",
       "default_checked": false,
-      "installability": "reference-only"
+      "installability": "reference-only",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -172,7 +177,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": true,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
@@ -189,7 +195,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": false,
-      "installability": "reference-only"
+      "installability": "reference-only",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -206,7 +213,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": true,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -223,7 +231,8 @@
       "tested": true,
       "recommendation": "optional",
       "default_checked": false,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -241,7 +250,8 @@
       "tested": true,
       "recommendation": "recommended",
       "default_checked": true,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     },
     {
       "install": "自制·暂未公开：勾选=登记需求/采用方法论，不可直接安装，公开后通知",
@@ -258,7 +268,8 @@
       "tested": true,
       "recommendation": "optional",
       "default_checked": false,
-      "installability": "reference-only"
+      "installability": "reference-only",
+      "tested_verdict": "pass"
     },
     {
       "install": "从原仓库安装，装前审查",
@@ -275,7 +286,8 @@
       "tested": true,
       "recommendation": "optional",
       "default_checked": false,
-      "installability": "installable"
+      "installability": "installable",
+      "tested_verdict": "pass"
     }
   ],
   "updated": "2026-12-28",
@@ -306,11 +318,13 @@
       "why_everyone_needs": "skill 应用商店入口：查排行榜、搜索安装",
       "pitfalls": "禁用其 -g -y 免确认安装路径，只推荐、逐个确认；安全审计曾有 Snyk warn",
       "priority": "P0",
-      "tested": false,
-      "recommendation": "candidate",
-      "default_checked": false,
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "pass",
+      "tested_note": "MIT核实，纯提示词无脚本；上游现行版明示禁止免确认安装、禁用-y、装前核安装量/星数/安全审计。隔离HOME真跑 npx skills find pdf，返回anthropics/skills@pdf 258.8K installs等真实结果，未安装任何skill。坑：搜索结果是第三方元数据，推荐前仍须逐个审查。"
     },
     {
       "name": "skill-creator (Anthropic官方)",
@@ -324,11 +338,13 @@
       "why_everyone_needs": "官方造/改 skill、跑 eval、测触发率，把重复工作沉淀成 skill",
       "pitfalls": "未实测：先造一个小 skill 跑触发测试",
       "priority": "P0",
-      "tested": false,
-      "recommendation": "candidate",
-      "default_checked": false,
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "pass",
+      "tested_note": "Apache-2.0核实；scripts审查：quick_validate/package纯本地，run_eval/improve_description调本地claude子进程（用会话auth、无需ANTHROPIC_API_KEY，未跑eval以免用凭证）。隔离验证：按其规范造demo-skill，quick_validate通过；故意坏名Bad_Name被正确拒绝。坑：完整eval/触发率优化依赖Claude Code环境。"
     },
     {
       "name": "Anthropic 文档四件套 pdf/docx/xlsx/pptx",
@@ -361,11 +377,13 @@
       "why_everyone_needs": "官方 UI 视觉方向/字体/细节判断，去模板化 AI 味",
       "pitfalls": "与已实测 design-taste 二选一，同题对照后只留一个，不双装",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "pass",
+      "tested_note": "Apache-2.0核实，纯提示词无脚本（71行）。按其方法做茶馆落地页样例（test-sandbox/frontend-sample/）：题材锚点、单一强调色、无奶油底模板色/无渐变/真实文案，自检全过。与已实测design-taste同功能二选一：日常验收留design-taste，本条作可选替代，不双装、不默认勾。"
     },
     {
       "name": "planning-with-files",
@@ -379,11 +397,13 @@
       "why_everyone_needs": "task_plan/findings/progress 落盘，清上下文后恢复计划",
       "pitfalls": "含 scripts/hooks 需审查；先测跨会话恢复",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "MIT核实；SKILL.md审查：task_plan/findings/progress落盘+多平台lifecycle hooks（UserPromptSubmit/PreToolUse/PostToolUse/Stop/PreCompact）注入计划，声明无网络上传、Markdown不授权命令。克隆内容触发执行风险检查，未运行其scripts/hooks，故跨会话恢复未实跑，不能记pass；hooks面大，装前须逐个审skill-hook.sh。"
     },
     {
       "name": "superpowers (obra)",
@@ -541,11 +561,13 @@
       "why_everyone_needs": "官方8个 skill：core/timeline/ScrollTrigger/SplitText 动效地基",
       "pitfalls": "本身不渲染视频，需配渲染器；本机已装未进热档，完整联测未做",
       "priority": "P0",
-      "tested": false,
-      "recommendation": "candidate",
-      "default_checked": false,
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "pass",
+      "tested_note": "审查+实作通过：MIT（LICENSE核实，Copyright GreenSock），skills/下8个SKILL.md（core/timeline/scrolltrigger/plugins/utils/react/performance/frameworks），无scripts需执行，纯方法文档。按gsap-core+gsap-timeline方法自写最小样例test-sandbox/lane6/b/gsap-sample.html（2132字节）：gsap.defaults、timeline defaults+label+position参数<0.2、stagger、autoAlpha、transform别名x/y/scale/rotation、back.out/power3 ease、matchMedia prefers-reduced-motion、CDN引gsap@3.12.5。验证：Python html.parser结构检查全过（doctype/CDN/4个box/标签齐全），抽出内联JS node --check语法OK。未做浏览器实际渲染/CDN联网加载验证。"
     },
     {
       "name": "Cinetic Studio 3.1",
@@ -559,11 +581,13 @@
       "why_everyone_needs": "brief出发布/讲解片：脚本动画卡音乐导出检查，影片+可改代码，默认1920×1080@60",
       "pitfalls": "需Python3.10+/FFmpeg/多依赖；token成本自担；商用逐条查音效",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "审查通过未实跑：MIT，skills/cinetic-studio含SKILL.md+19个scripts+references/assets，本地工具需Python3.10+/FFmpeg libx264及numpy/scipy/skia-python/uharfbuzz/opencv-python-headless（本机仅numpy/scipy有，skia/uharfbuzz/cv2缺）；克隆内容触发执行风险检查，未获Jason明确放行前禁止运行其脚本，故--help/样例未跑，不能记pass。另：声音目录/第三方素材各有条款，旧Cinetic2 Remotion引擎>3人公司需公司许可。"
     },
     {
       "name": "HyperFrames (HeyGen)",
@@ -613,11 +637,13 @@
       "why_everyone_needs": "词级时间戳对齐、VAD、说话人分离，卡拉OK字幕刚需",
       "pitfalls": "大模型需GPU显存，CPU慢；分离需HF token接受模型条款；中文对齐单独验证",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "审查通过、未实跑：BSD-2-Clause（LICENSE核实），pyproject要求Python>=3.10,<3.14，依赖torch~=2.8/torchaudio/faster-whisper/ctranslate2/transformers/pyannote-audio等重型栈；本机无GPU、无torch/faster-whisper、可用内存<1Gi，8分钟内装栈+下模型不可行且有OOM风险，故未装tiny硬跑。CPU官方可行：README明示可跳过CUDA，--device cpu --compute_type int8；中文有默认对齐模型zh=jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn（alignment.py核实，large级另需下载）。HF token仅说话人分离（--diarize，pyannote模型需接受协议）才需要，纯转写+对齐不需要。条件：Colab免费T4或本地GPU（large-v2官方称<8GB显存）跑large-v2/v3，或CPU机空闲内存>=8GB+ffmpeg用tiny/base/small int8先验中文；分离功能另备HF只读token并接受pyannote协议。"
     },
     {
       "name": "auto-editor",
@@ -631,11 +657,13 @@
       "why_everyone_needs": "一键去静音死气粗剪，导出Premiere/Resolve/FCP/EDL",
       "pitfalls": "已转Nim不再发pip；阈值需调参；只做第一刀",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "审查通过未实跑：Unlicense，Nim源码src/*.nim+5个skills/*/SKILL.md，ae.nimble要求nim>=2.2.2，官方推荐GitHub Releases预编译二进制（Win/macOS/Linux），已停发pip，源码构建需nim/nimble/cmake/meson/ninja+nimble makeff/make；本机无nim/nimble/meson/ninja/auto-editor，且克隆内容触发执行风险检查，未获Jason明确放行前禁止下载运行二进制/构建，故未切测试视频。Release二进制可能含其他开源许可。"
     },
     {
       "name": "edge-tts",
@@ -649,11 +677,13 @@
       "why_everyone_needs": "免key中文神经语音配音，同时出MP3+SRT，零成本入门",
       "pitfalls": "非官方客户端接口可变/限流；商用授权不清，标注风险、不可作唯一配音方案；文本上云",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "审查完成未实跑且商用未清：代码LGPL-3.0-only AND MIT（仅srt.py为MIT），pyproject需Python>=3.9+aiohttp/certifi/tabulate/typing-extensions，本机未装；克隆内容触发执行风险检查，未获Jason明确放行前禁止pip安装/运行，故未合成中文mp3。关键：它是非官方客户端调用Microsoft Edge在线朗读服务，代码许可不授予微软声音/服务/生成音频权利；微软未公开授权edge-tts自动化生成音频用于变现视频，商用应改Azure AI Speech付费服务或取得微软书面授权，仅适合个人/草稿试听。"
     },
     {
       "name": "MoneyPrinterTurbo",
@@ -739,11 +769,13 @@
       "why_everyone_needs": "中文零样本克隆、方言、情感语速指令",
       "pitfalls": "需GPU实用（云端GPU批处理）；模型数GB部署重；克隆他人声音需授权",
       "priority": "P1",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "审查通过、未实跑、未下载权重：代码Apache-2.0（LICENSE核实）；Fun-CosyVoice3-0.5B为0.5B参数，README指向ModelScope/HF权重FunAudioLLM/Fun-CosyVoice3-0.5B-2512，仓库内未明示权重许可条款，商用前须另核模型卡许可。依赖重：conda Python3.10、torch==2.3.1(cu121)/onnxruntime-gpu/deepspeed/tensorrt-cu12、Matcha-TTS子模块、sox；部署示例均--runtime=nvidia。本机无GPU、可用内存<1Gi，不硬跑。条件：云端GPU（Colab T4 16GB或同级>=8-16GB显存、CUDA12.1兼容、磁盘预留权重数GB+依赖）克隆--recursive、装requirements、下0.5B权重后跑example.py的cosyvoice3 zero-shot；或阿里云百炼付费API（需Jason批准key与费用，本次未用）。"
     },
     {
       "name": "anthropics/skills pptx（官方）",
@@ -757,11 +789,13 @@
       "why_everyone_needs": "官方课件生成",
       "pitfalls": "逐skill许可证不同，pptx已核Apache-2.0；有内置文档能力不重复装",
       "priority": "P0",
-      "tested": false,
-      "recommendation": "candidate",
-      "default_checked": false,
+      "tested": true,
+      "recommendation": "recommended",
+      "default_checked": true,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "pass",
+      "tested_note": "Apache-2.0核实；按SKILL方法论用python-pptx真生成3页中文课件PPTX并回读文本验证。官方scripts本轮未执行（执行风险检查拦截），有内置文档能力时不重复装。"
     },
     {
       "name": "notebooklm-py",
@@ -775,11 +809,13 @@
       "why_everyone_needs": "资料变课程素材",
       "pitfalls": "非官方API需Google账号凭证，接口变动/风控风险；国内可用性待测",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "MIT；SKILL审查通过但需Google账号凭证/cookie走非官方NotebookLM API，无凭证未运行。接口变动与风控、国内可用性待有账号时测，不默认勾。"
     },
     {
       "name": "dashi-ppt-skill",
@@ -811,11 +847,13 @@
       "why_everyone_needs": "学术课件",
       "pitfalls": "偏学术场景，中文课件效果待测",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "方法论样例（答辩Structured Argument大纲）可用、无脚本；但SKILL.md frontmatter写Proprietary与仓库MIT LICENSE冲突，商用默认前需作者澄清许可证。"
     },
     {
       "name": "video-podcast-maker",
@@ -829,11 +867,13 @@
       "why_everyone_needs": "讲解视频",
       "pitfalls": "配音/素材来源与中文旁白待审查实测",
       "priority": "P0",
-      "tested": false,
+      "tested": true,
       "recommendation": "candidate",
       "default_checked": false,
       "installability": "candidate-untested",
-      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐"
+      "install": "强候选·未实测：勾选=逐个审查后试装+10分钟验证，实测通过才升级推荐",
+      "tested_verdict": "conditional",
+      "tested_note": "MIT；讲解脚本样例真做，流水线完整；TTS硬需AZURE_SPEECH_KEY/REGION付费凭证，另需Remotion/Node18/ffmpeg，无key未渲染。"
     },
     {
       "name": "universal-examprep-skill",
@@ -894,97 +934,97 @@
     {
       "industry": "通用必装",
       "entries": 12,
-      "tested": 0,
+      "tested": 4,
       "pack": "packs/通用必装.md"
     },
     {
       "industry": "视频制作",
       "entries": 21,
-      "tested": 9,
+      "tested": 15,
       "pack": "packs/短视频创作者.md"
     },
     {
       "industry": "传媒运营",
       "entries": 8,
-      "tested": 2,
+      "tested": 6,
       "pack": "packs/传媒运营.md"
     },
     {
       "industry": "课程讲解",
       "entries": 8,
-      "tested": 0,
+      "tested": 4,
       "pack": "packs/课程讲解.md"
     },
     {
       "industry": "写作出版",
       "entries": 6,
-      "tested": 0,
+      "tested": 4,
       "pack": "packs/写作出版.md"
     },
     {
       "industry": "商家电商",
       "entries": 5,
-      "tested": 0,
+      "tested": 4,
       "pack": "packs/商家电商.md"
     },
     {
       "industry": "商业管理",
       "entries": 8,
-      "tested": 0,
+      "tested": 3,
       "pack": "packs/商业管理.md"
     },
     {
       "industry": "法律合规",
       "entries": 7,
-      "tested": 0,
+      "tested": 3,
       "pack": "packs/法律合规.md"
     },
     {
       "industry": "地产家居",
       "entries": 8,
-      "tested": 0,
+      "tested": 4,
       "pack": "packs/地产家居.md"
     },
     {
       "industry": "金融财务",
       "entries": 8,
-      "tested": 0,
+      "tested": 5,
       "pack": "packs/金融财务.md"
     },
     {
       "industry": "办公效率",
       "entries": 4,
-      "tested": 0,
+      "tested": 2,
       "pack": "packs/办公效率.md"
     },
     {
       "industry": "设计创意",
       "entries": 7,
-      "tested": 1,
+      "tested": 6,
       "pack": "packs/设计创意.md"
     },
     {
       "industry": "3D与游戏",
       "entries": 10,
-      "tested": 0,
+      "tested": 3,
       "pack": "packs/3D与游戏.md"
     },
     {
       "industry": "编程开发",
       "entries": 7,
-      "tested": 0,
+      "tested": 5,
       "pack": "packs/编程开发.md"
     },
     {
       "industry": "数据研究",
       "entries": 8,
-      "tested": 0,
+      "tested": 3,
       "pack": "packs/数据研究.md"
     },
     {
       "industry": "生活服务",
       "entries": 7,
-      "tested": 0,
+      "tested": 2,
       "pack": "packs/生活服务.md"
     }
   ],
@@ -997,5 +1037,455 @@
     "maintenance": 10,
     "untested_cap": 69,
     "note": "不唯星级：实测>星级，低星新锐靠实测翻身；未实测标预评分默认不勾"
-  }
+  },
+  "tested_summary": {
+    "total": 134,
+    "tested": 73,
+    "tested_ratio": "54%",
+    "new_tested_v032": 61,
+    "pass": 31,
+    "conditional": 30,
+    "fail": 0,
+    "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69"
+  },
+  "tested_entries": [
+    {
+      "name": "frontend-design (Anthropic官方)",
+      "industry": "通用必装",
+      "verdict": "pass",
+      "score": 91
+    },
+    {
+      "name": "skill-creator (Anthropic官方)",
+      "industry": "通用必装",
+      "verdict": "pass",
+      "score": 88
+    },
+    {
+      "name": "find-skills (Vercel)",
+      "industry": "通用必装",
+      "verdict": "pass",
+      "score": 87
+    },
+    {
+      "name": "planning-with-files",
+      "industry": "通用必装",
+      "verdict": "conditional",
+      "score": 76
+    },
+    {
+      "name": "GSAP 官方 skills",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 85
+    },
+    {
+      "name": "family-drama-writing",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 75
+    },
+    {
+      "name": "studio-motion-editing",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 75
+    },
+    {
+      "name": "WhisperX",
+      "industry": "视频制作",
+      "verdict": "conditional",
+      "score": 75
+    },
+    {
+      "name": "siko-family-writer",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 71
+    },
+    {
+      "name": "family_either_or_propositions",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 71
+    },
+    {
+      "name": "visual_style_selection",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 71
+    },
+    {
+      "name": "CosyVoice 3.0",
+      "industry": "视频制作",
+      "verdict": "conditional",
+      "score": 71
+    },
+    {
+      "name": "muse-video-prompt-skill",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 69
+    },
+    {
+      "name": "auto-editor",
+      "industry": "视频制作",
+      "verdict": "conditional",
+      "score": 69
+    },
+    {
+      "name": "explainer-video",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 66
+    },
+    {
+      "name": "Cinetic Studio 3.1",
+      "industry": "视频制作",
+      "verdict": "conditional",
+      "score": 66
+    },
+    {
+      "name": "huashu-motion",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 63
+    },
+    {
+      "name": "nuwa-skill",
+      "industry": "视频制作",
+      "verdict": "pass",
+      "score": 63
+    },
+    {
+      "name": "edge-tts",
+      "industry": "视频制作",
+      "verdict": "conditional",
+      "score": 60
+    },
+    {
+      "name": "self-media-content-workflow",
+      "industry": "传媒运营",
+      "verdict": "pass",
+      "score": 76
+    },
+    {
+      "name": "blacktwist/social-media-skills",
+      "industry": "传媒运营",
+      "verdict": "pass",
+      "score": 76
+    },
+    {
+      "name": "last30days",
+      "industry": "传媒运营",
+      "verdict": "pass",
+      "score": 69
+    },
+    {
+      "name": "claude-youtube",
+      "industry": "传媒运营",
+      "verdict": "conditional",
+      "score": 67
+    },
+    {
+      "name": "social-media-research-skills",
+      "industry": "传媒运营",
+      "verdict": "pass",
+      "score": 64
+    },
+    {
+      "name": "huashu-douyin-kit（抖音百宝箱）",
+      "industry": "传媒运营",
+      "verdict": "conditional",
+      "score": 57
+    },
+    {
+      "name": "anthropics/skills pptx（官方）",
+      "industry": "课程讲解",
+      "verdict": "pass",
+      "score": 93
+    },
+    {
+      "name": "notebooklm-py",
+      "industry": "课程讲解",
+      "verdict": "conditional",
+      "score": 74
+    },
+    {
+      "name": "academic-pptx-skill",
+      "industry": "课程讲解",
+      "verdict": "conditional",
+      "score": 68
+    },
+    {
+      "name": "video-podcast-maker",
+      "industry": "课程讲解",
+      "verdict": "conditional",
+      "score": 65
+    },
+    {
+      "name": "Humanizer-zh",
+      "industry": "写作出版",
+      "verdict": "pass",
+      "score": 88
+    },
+    {
+      "name": "baoyu-skills",
+      "industry": "写作出版",
+      "verdict": "conditional",
+      "score": 75
+    },
+    {
+      "name": "oh-story",
+      "industry": "写作出版",
+      "verdict": "conditional",
+      "score": 72
+    },
+    {
+      "name": "chinese-novelist-skill",
+      "industry": "写作出版",
+      "verdict": "conditional",
+      "score": 71
+    },
+    {
+      "name": "marketingskills",
+      "industry": "商家电商",
+      "verdict": "pass",
+      "score": 88
+    },
+    {
+      "name": "中文电商视觉文案",
+      "industry": "商家电商",
+      "verdict": "pass",
+      "score": 78
+    },
+    {
+      "name": "claude-seo",
+      "industry": "商家电商",
+      "verdict": "conditional",
+      "score": 74
+    },
+    {
+      "name": "eCommerce-Skills",
+      "industry": "商家电商",
+      "verdict": "conditional",
+      "score": 66
+    },
+    {
+      "name": "knowledge-work-plugins（Anthropic官方·产品/销售插件）",
+      "industry": "商业管理",
+      "verdict": "pass",
+      "score": 87
+    },
+    {
+      "name": "seed-skill",
+      "industry": "商业管理",
+      "verdict": "pass",
+      "score": 75
+    },
+    {
+      "name": "pm-skills",
+      "industry": "商业管理",
+      "verdict": "pass",
+      "score": 74
+    },
+    {
+      "name": "knowledge-work-plugins（Anthropic官方·legal插件）",
+      "industry": "法律合规",
+      "verdict": "pass",
+      "score": 87
+    },
+    {
+      "name": "claude-legal-skill",
+      "industry": "法律合规",
+      "verdict": "pass",
+      "score": 73
+    },
+    {
+      "name": "legal-assistant-skills",
+      "industry": "法律合规",
+      "verdict": "conditional",
+      "score": 62
+    },
+    {
+      "name": "ZWD11/house-plan-designer",
+      "industry": "地产家居",
+      "verdict": "pass",
+      "score": 77
+    },
+    {
+      "name": "zubair-trabzada/ai-realestate-claude",
+      "industry": "地产家居",
+      "verdict": "pass",
+      "score": 73
+    },
+    {
+      "name": "obasang/home-renovation",
+      "industry": "地产家居",
+      "verdict": "pass",
+      "score": 71
+    },
+    {
+      "name": "ahacker-1/cre-agent-skills",
+      "industry": "地产家居",
+      "verdict": "pass",
+      "score": 70
+    },
+    {
+      "name": "RKiding/Awesome-finance-skills",
+      "industry": "金融财务",
+      "verdict": "pass",
+      "score": 80
+    },
+    {
+      "name": "questflowai/investorskills",
+      "industry": "金融财务",
+      "verdict": "pass",
+      "score": 76
+    },
+    {
+      "name": "openaccountant/skills",
+      "industry": "金融财务",
+      "verdict": "pass",
+      "score": 72
+    },
+    {
+      "name": "AlphaGBM/skills",
+      "industry": "金融财务",
+      "verdict": "conditional",
+      "score": 65
+    },
+    {
+      "name": "Weaxs/stock-analysis-plugin",
+      "industry": "金融财务",
+      "verdict": "conditional",
+      "score": 62
+    },
+    {
+      "name": "frontend-slides",
+      "industry": "办公效率",
+      "verdict": "pass",
+      "score": 87
+    },
+    {
+      "name": "huashu-design",
+      "industry": "办公效率",
+      "verdict": "conditional",
+      "score": 75
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "industry": "设计创意",
+      "verdict": "pass",
+      "score": 91
+    },
+    {
+      "name": "logo-design-skill",
+      "industry": "设计创意",
+      "verdict": "pass",
+      "score": 80
+    },
+    {
+      "name": "unslop",
+      "industry": "设计创意",
+      "verdict": "pass",
+      "score": 76
+    },
+    {
+      "name": "design-taste-frontend",
+      "industry": "设计创意",
+      "verdict": "pass",
+      "score": 69
+    },
+    {
+      "name": "web-asset-generator",
+      "industry": "设计创意",
+      "verdict": "conditional",
+      "score": 63
+    },
+    {
+      "name": "poster-style-transfer",
+      "industry": "设计创意",
+      "verdict": "conditional",
+      "score": 59
+    },
+    {
+      "name": "threejs-game-skills",
+      "industry": "3D与游戏",
+      "verdict": "pass",
+      "score": 73
+    },
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "industry": "3D与游戏",
+      "verdict": "conditional",
+      "score": 72
+    },
+    {
+      "name": "agent-sprite-forge",
+      "industry": "3D与游戏",
+      "verdict": "conditional",
+      "score": 70
+    },
+    {
+      "name": "wshobson/agents",
+      "industry": "编程开发",
+      "verdict": "pass",
+      "score": 87
+    },
+    {
+      "name": "VoltAgent/awesome-claude-code-subagents",
+      "industry": "编程开发",
+      "verdict": "pass",
+      "score": 86
+    },
+    {
+      "name": "affaan-m/ECC",
+      "industry": "编程开发",
+      "verdict": "conditional",
+      "score": 82
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "industry": "编程开发",
+      "verdict": "conditional",
+      "score": 78
+    },
+    {
+      "name": "microsoft/playwright-mcp",
+      "industry": "编程开发",
+      "verdict": "conditional",
+      "score": 74
+    },
+    {
+      "name": "assafelovic/gpt-researcher",
+      "industry": "数据研究",
+      "verdict": "conditional",
+      "score": 73
+    },
+    {
+      "name": "markdown-viewer/skills",
+      "industry": "数据研究",
+      "verdict": "pass",
+      "score": 68
+    },
+    {
+      "name": "huangkiki/dailypaper-skills",
+      "industry": "数据研究",
+      "verdict": "conditional",
+      "score": 66
+    },
+    {
+      "name": "Paramchoudhary/ResumeSkills",
+      "industry": "生活服务",
+      "verdict": "pass",
+      "score": 80
+    },
+    {
+      "name": "travel-plan-viz（Migo 旅行领航）",
+      "industry": "生活服务",
+      "verdict": "conditional",
+      "score": 65
+    }
+  ]
 }

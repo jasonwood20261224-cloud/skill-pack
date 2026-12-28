@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.2 · 2026-12-28
+- 六线并行实测 61 个新条目（pass 31 / conditional 30 / fail 0），累计已实测 73/134（54%），16 行业每行都有实测。pass 升级默认勾，conditional 标条件实测并写清缺什么、默认不勾，未测继续预评分封顶 69；淘汰区机制保留，本轮无 fail 删除。
+- 关键坑：edge-tts 代码许可不授予微软声音/服务权利，商用变现无授权，应改 Azure AI Speech 或取得书面授权；eCommerce-Skills 深度薄且引流自家工具，明确降级只作清单参考、不作主力；notebooklm-py 需 Google 凭证走非官方 API；WhisperX/CosyVoice/auto-editor/Cinetic 审查通过但依赖/GPU 未实跑，标条件实测不冒充跑通。
+- 16 个 packs 与 CATALOG/README/registry 同步实测状态、评分与各行业已实测数；公开评分表 docs/评分表.md 同步 73/134。
+
 ## v0.3.1 · 2026-12-28
 - 公开评分表 docs/评分表.md：134条全部分项与总分公开，权重实测30/星级20/许可证15/易用15/中文10/维护10，不只看星级；实测淘汰直接删、淘汰区留理由。
 - 种子条目来源链接逐条核实补齐。

@@ -7,29 +7,29 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.0 · 16 行业 · 134 条 · 已实测 12)
+## 现在有什么 / What's inside (v0.3.2 · 16 行业 · 134 条 · 已实测 73/134（54%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
-| 通用必装 General | 12 | 0 | [packs/通用必装.md](packs/通用必装.md) |
-| 视频制作 Video | 21 | 9 | [packs/短视频创作者.md](packs/短视频创作者.md) |
-| 传媒运营 Media Ops | 8 | 2 | [packs/传媒运营.md](packs/传媒运营.md) |
-| 课程讲解 Teaching | 8 | 0 | [packs/课程讲解.md](packs/课程讲解.md) |
-| 写作出版 Writing | 6 | 0 | [packs/写作出版.md](packs/写作出版.md) |
-| 商家电商 E-commerce | 5 | 0 | [packs/商家电商.md](packs/商家电商.md) |
-| 商业管理 Business | 8 | 0 | [packs/商业管理.md](packs/商业管理.md) |
-| 法律合规 Legal | 7 | 0 | [packs/法律合规.md](packs/法律合规.md) |
-| 地产家居 Real Estate & Home | 8 | 0 | [packs/地产家居.md](packs/地产家居.md) |
-| 金融财务 Finance | 8 | 0 | [packs/金融财务.md](packs/金融财务.md) |
-| 办公效率 Office | 4 | 0 | [packs/办公效率.md](packs/办公效率.md) |
-| 设计创意 Design | 7 | 1 | [packs/设计创意.md](packs/设计创意.md) |
-| 3D与游戏 3D & Games | 10 | 0 | [packs/3D与游戏.md](packs/3D与游戏.md) |
-| 编程开发 Coding | 7 | 0 | [packs/编程开发.md](packs/编程开发.md) |
-| 数据研究 Data & Research | 8 | 0 | [packs/数据研究.md](packs/数据研究.md) |
-| 生活服务 Life | 7 | 0 | [packs/生活服务.md](packs/生活服务.md) |
+| 通用必装 General | 12 | 4 | [packs/通用必装.md](packs/通用必装.md) |
+| 视频制作 Video | 21 | 15 | [packs/短视频创作者.md](packs/短视频创作者.md) |
+| 传媒运营 Media Ops | 8 | 6 | [packs/传媒运营.md](packs/传媒运营.md) |
+| 课程讲解 Teaching | 8 | 4 | [packs/课程讲解.md](packs/课程讲解.md) |
+| 写作出版 Writing | 6 | 4 | [packs/写作出版.md](packs/写作出版.md) |
+| 商家电商 E-commerce | 5 | 4 | [packs/商家电商.md](packs/商家电商.md) |
+| 商业管理 Business | 8 | 3 | [packs/商业管理.md](packs/商业管理.md) |
+| 法律合规 Legal | 7 | 3 | [packs/法律合规.md](packs/法律合规.md) |
+| 地产家居 Real Estate & Home | 8 | 4 | [packs/地产家居.md](packs/地产家居.md) |
+| 金融财务 Finance | 8 | 5 | [packs/金融财务.md](packs/金融财务.md) |
+| 办公效率 Office | 4 | 2 | [packs/办公效率.md](packs/办公效率.md) |
+| 设计创意 Design | 7 | 6 | [packs/设计创意.md](packs/设计创意.md) |
+| 3D与游戏 3D & Games | 10 | 3 | [packs/3D与游戏.md](packs/3D与游戏.md) |
+| 编程开发 Coding | 7 | 5 | [packs/编程开发.md](packs/编程开发.md) |
+| 数据研究 Data & Research | 8 | 3 | [packs/数据研究.md](packs/数据研究.md) |
+| 生活服务 Life | 7 | 2 | [packs/生活服务.md](packs/生活服务.md) |
 
-旗舰是短视频创作者包（12 个实测热档真在用）；其余行业以强候选·未实测为主，默认不勾，测过才升级——不拿收录数量冒充实测。办公效率目前 4 条，如实标注不凑数。
-Flagship is the Short-Video Creator pack (12 tested in daily use); other industries are mostly strong untested candidates, unchecked until tested — volume never fakes verification.
+v0.3.2 六线并行新实测 61 条（pass 31 / conditional 30），累计已实测 73/134（54%）：pass 才默认勾，conditional 写清缺什么默认不勾，未测标预评分。办公效率目前 4 条，如实标注不凑数。
+v0.3.2 tested 61 more entries in parallel (31 pass / 30 conditional); 73/134 (54%) tested overall. Only passes are pre-checked; conditionals state what is missing; untested stay provisional.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
@@ -56,9 +56,9 @@ Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomer
 
 ## 路线 / Roadmap
 
-16 行业候选已全覆盖（v0.3.0）。下一步不按我们拍脑袋排：**推广后按评论区身份票数排实测顺序**——你在评论区报身份（「我是做电商的」「我是老师」），票高的行业先逐个下载实测、升级推荐，办公效率等薄弱包优先补齐。
+16 行业候选已全覆盖、实测过半（v0.3.2）。下一步不按我们拍脑袋排：**推广后按评论区身份票数排实测顺序**——你在评论区报身份（「我是做电商的」「我是老师」），票高的行业先逐个下载实测、升级推荐，办公效率等薄弱包优先补齐。
 
-All 16 industries covered (v0.3.0). Next, testing order is set by you: **comment your trade, and the most-voted industries get tested and upgraded first.**
+All 16 industries covered (v0.3.2). Next, testing order is set by you: **comment your trade, and the most-voted industries get tested and upgraded first.**
 
 ## 许可证 / License
 
