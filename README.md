@@ -7,7 +7,7 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.15 · 16 行业 · 140 条 · 已实测 140/140（100%）)
+## 现在有什么 / What's inside (v0.3.16 · 17 行业 · 151 条 · 已实测 151/151（100%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 课程讲解 Teaching | 9 | 9 | [packs/课程讲解.md](packs/课程讲解.md) |
 | 写作出版 Writing | 6 | 6 | [packs/写作出版.md](packs/写作出版.md) |
 | 商家电商 E-commerce | 5 | 5 | [packs/商家电商.md](packs/商家电商.md) |
-| 商业管理 Business | 9 | 9 | [packs/商业管理.md](packs/商业管理.md) |
+| 商业管理 Business | 8 | 8 | [packs/商业管理.md](packs/商业管理.md) |
 | 法律合规 Legal | 7 | 7 | [packs/法律合规.md](packs/法律合规.md) |
 | 地产家居 Real Estate & Home | 8 | 8 | [packs/地产家居.md](packs/地产家居.md) |
 | 金融财务 Finance | 8 | 8 | [packs/金融财务.md](packs/金融财务.md) |
@@ -27,11 +27,12 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 编程开发 Coding | 7 | 7 | [packs/编程开发.md](packs/编程开发.md) |
 | 数据研究 Data & Research | 8 | 8 | [packs/数据研究.md](packs/数据研究.md) |
 | 生活服务 Life | 7 | 7 | [packs/生活服务.md](packs/生活服务.md) |
+| 远程兼职赚钱 Remote & Freelance | 12 | 12 | [packs/远程兼职赚钱.md](packs/远程兼职赚钱.md) |
 
 **选装页 / Picker**：[docs/index.html](docs/index.html)（筛选/勾选/一键复制安装指令；GitHub Pages 开启后为 https://jasonwood20261224-cloud.github.io/skill-pack/ ）
 
-v0.3.15 新增 n8n自动化（n8n-io/n8n，215,930★，Sustainable Use License Fair-code，68 分 conditional 进商业管理条件区默认不勾：自用行、收费为客户搭建/维护工作流行，托管转售/白标不行；需自托管运维，工作流结构校验 7/7、实例未真跑已明示）；累计 140 条、已实测 140/140（100%）：pass 才默认勾，conditional 默认不勾并写清缺什么，无未测条目。
-v0.3.15 adds n8n (215,930 stars, Fair-code Sustainable Use License, conditional 68, unchecked by default: self-use and paid client build/maintenance OK, hosted resale/white-label not allowed; self-hosting required). 140/140 (100%) tested overall. Only passes are pre-checked.
+v0.3.16 新增第 17 类目「远程兼职赚钱」12 条（n8n自动化迁入主归属 + 新增 11 条审查实测：落地页模板库 pass 默认勾，AI搞钱手册/闲鱼监控/远程工作指南/一人企业法等 conditional 写清缺什么，自由职业指南 fail 淘汰留理由）；累计 151 条、已实测 151/151（100%）。收入类宣称一律未核实，不承诺赚钱。
+v0.3.16 adds the 17th pack "Remote & Freelance" (12 entries, n8n moved here, 11 newly tested, 1 fail removed). 151/151 (100%) tested. Income claims are unverified; no earnings promised.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
@@ -58,9 +59,9 @@ Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomer
 
 ## 路线 / Roadmap
 
-16 行业候选已全覆盖、140 条全部实测（v0.3.15）。下一步：**推广后按评论区反馈排更新顺序**——你在评论区报身份（「我是做电商的」「我是老师」），并说哪条装不上/不好用；每日巡检查上游更新、许可证变化与新候选，条件实测条目在账号/GPU/本体等条件具备时复测升级。
+17 行业候选已全覆盖、151 条全部实测（v0.3.16）。下一步：**推广后按评论区反馈排更新顺序**——你在评论区报身份（「我是做电商的」「我是老师」），并说哪条装不上/不好用；每日巡检查上游更新、许可证变化与新候选，条件实测条目在账号/GPU/本体等条件具备时复测升级。
 
-All 16 industries covered, all 140 entries tested (v0.3.15). Next: **comment your trade and what did not work for you** — daily checks track upstream updates and license changes, and conditional entries get retested when their missing condition is met.
+All 17 industries covered, all 151 entries tested (v0.3.16). Next: **comment your trade and what did not work for you** — daily checks track upstream updates and license changes, and conditional entries get retested when their missing condition is met.
 
 ## 许可证 / License
 

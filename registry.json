@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.15",
+ "pack_version": "0.3.16",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -1020,8 +1020,8 @@
   },
   {
    "industry": "商业管理",
-   "entries": 9,
-   "tested": 9,
+   "entries": 8,
+   "tested": 8,
    "pack": "packs/商业管理.md"
   },
   {
@@ -1077,6 +1077,11 @@
    "entries": 7,
    "tested": 7,
    "pack": "packs/生活服务.md"
+  },
+  {
+   "industry": "远程兼职赚钱",
+   "entries": 12,
+   "tested": 12
   }
  ],
  "scoring": {
@@ -1090,13 +1095,13 @@
   "note": "不唯星级：实测>星级，低星新锐靠实测翻身；未实测标预评分默认不勾"
  },
  "tested_summary": {
-  "total": 140,
-  "tested": 140,
+  "total": 151,
+  "tested": 151,
   "tested_ratio": "100%",
   "new_tested_v033": 4,
-  "pass": 42,
-  "conditional": 86,
-  "fail": 0,
+  "pass": 44,
+  "conditional": 95,
+  "fail": 1,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
   "new_tested_v034": 7,
   "new_tested_v035": 6,
@@ -1109,7 +1114,8 @@
   "new_tested_v0312": 6,
   "new_tested_v0313": 5,
   "new_tested_v0314": 2,
-  "new_tested_v0315": 1
+  "new_tested_v0315": 1,
+  "new_tested_v0316": 11
  },
  "tested_entries": [
   {
@@ -1948,9 +1954,75 @@
   },
   {
    "name": "n8n-io/n8n",
-   "industry": "商业管理",
+   "industry": "远程兼职赚钱",
    "verdict": "conditional",
    "score": 68
+  },
+  {
+   "name": "XiaomingX/ai-money-maker-handbook",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 74
+  },
+  {
+   "name": "lukasz-madon/awesome-remote-job",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 74
+  },
+  {
+   "name": "PaulleDemon/awesome-landing-pages",
+   "industry": "远程兼职赚钱",
+   "verdict": "pass",
+   "score": 72
+  },
+  {
+   "name": "Usagi-org/ai-goofish-monitor",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 71
+  },
+  {
+   "name": "engineerapart/TheRemoteFreelancer",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 66
+  },
+  {
+   "name": "emredurukn/awesome-job-boards",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 66
+  },
+  {
+   "name": "easychen/opc-methodology",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 63
+  },
+  {
+   "name": "johackim/awesome-indiehackers",
+   "industry": "远程兼职赚钱",
+   "verdict": "pass",
+   "score": 61
+  },
+  {
+   "name": "easychen/lean-side-bussiness",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 54
+  },
+  {
+   "name": "apachecn/awesome-indie-zh",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 48
+  },
+  {
+   "name": "pranavp10/invoice-generator",
+   "industry": "远程兼职赚钱",
+   "verdict": "conditional",
+   "score": 42
   }
  ]
 }
