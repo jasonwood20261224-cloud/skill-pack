@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.13",
+ "pack_version": "0.3.14",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -290,7 +290,7 @@
    "tested_verdict": "pass"
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "selection": {
   "states": {
    "recommended": "推荐：默认勾选 [x]，整包确认时一并安装（仍逐个审查）",
@@ -996,14 +996,14 @@
   },
   {
    "industry": "传媒运营",
-   "entries": 8,
-   "tested": 8,
+   "entries": 9,
+   "tested": 9,
    "pack": "packs/传媒运营.md"
   },
   {
    "industry": "课程讲解",
-   "entries": 8,
-   "tested": 8,
+   "entries": 9,
+   "tested": 9,
    "pack": "packs/课程讲解.md"
   },
   {
@@ -1090,11 +1090,11 @@
   "note": "不唯星级：实测>星级，低星新锐靠实测翻身；未实测标预评分默认不勾"
  },
  "tested_summary": {
-  "total": 137,
-  "tested": 137,
+  "total": 139,
+  "tested": 139,
   "tested_ratio": "100%",
   "new_tested_v033": 4,
-  "pass": 40,
+  "pass": 42,
   "conditional": 85,
   "fail": 0,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
@@ -1107,7 +1107,8 @@
   "new_tested_v0310": 6,
   "new_tested_v0311": 6,
   "new_tested_v0312": 6,
-  "new_tested_v0313": 5
+  "new_tested_v0313": 5,
+  "new_tested_v0314": 2
  },
  "tested_entries": [
   {
@@ -1931,6 +1932,18 @@
    "industry": "3D与游戏",
    "verdict": "conditional",
    "score": 67
+  },
+  {
+   "name": "boraiks/illustrate",
+   "industry": "课程讲解",
+   "verdict": "pass",
+   "score": 70
+  },
+  {
+   "name": "oil-oil/xhs-check",
+   "industry": "传媒运营",
+   "verdict": "pass",
+   "score": 70
   }
  ]
 }
