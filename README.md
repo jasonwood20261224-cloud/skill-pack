@@ -7,7 +7,7 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.16 · 17 行业 · 151 条 · 已实测 151/151（100%）)
+## 现在有什么 / What's inside (v0.3.17 · 17 行业 · 153 条 · 已实测 153/153（100%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
@@ -15,9 +15,9 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 视频制作 Video | 21 | 21 | [packs/短视频创作者.md](packs/短视频创作者.md) |
 | 传媒运营 Media Ops | 9 | 9 | [packs/传媒运营.md](packs/传媒运营.md) |
 | 课程讲解 Teaching | 9 | 9 | [packs/课程讲解.md](packs/课程讲解.md) |
-| 写作出版 Writing | 6 | 6 | [packs/写作出版.md](packs/写作出版.md) |
+| 写作出版 Writing | 7 | 7 | [packs/写作出版.md](packs/写作出版.md) |
 | 商家电商 E-commerce | 5 | 5 | [packs/商家电商.md](packs/商家电商.md) |
-| 商业管理 Business | 8 | 8 | [packs/商业管理.md](packs/商业管理.md) |
+| 商业管理 Business | 9 | 9 | [packs/商业管理.md](packs/商业管理.md) |
 | 法律合规 Legal | 7 | 7 | [packs/法律合规.md](packs/法律合规.md) |
 | 地产家居 Real Estate & Home | 8 | 8 | [packs/地产家居.md](packs/地产家居.md) |
 | 金融财务 Finance | 8 | 8 | [packs/金融财务.md](packs/金融财务.md) |
@@ -31,8 +31,8 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 
 **选装页 / Picker**：[docs/index.html](docs/index.html)（筛选/勾选/一键复制安装指令；GitHub Pages 开启后为 https://jasonwood20261224-cloud.github.io/skill-pack/ ）
 
-v0.3.16 新增第 17 类目「远程兼职赚钱」12 条（n8n自动化迁入主归属 + 新增 11 条审查实测：落地页模板库 pass 默认勾，AI搞钱手册/闲鱼监控/远程工作指南/一人企业法等 conditional 写清缺什么，自由职业指南 fail 淘汰留理由）；累计 151 条、已实测 151/151（100%）。收入类宣称一律未核实，不承诺赚钱。
-v0.3.16 adds the 17th pack "Remote & Freelance" (12 entries, n8n moved here, 11 newly tested, 1 fail removed). 151/151 (100%) tested. Income claims are unverified; no earnings promised.
+v0.3.17 每日巡检（写作/商家/商业/法律）新增 2 条已实测 pass：改稿守门（xgmt1234/novel-revision-checker，72 分，中文网文改稿验收门禁真跑 21/21）与名著框架（wondelai/skills，73 分，67 个畅销书框架只装商业子集）；无替换。累计 153 条、已实测 153/153（100%）。
+v0.3.17 daily patrol (Writing/E-commerce/Business/Legal) adds 2 tested passes: a Chinese web-novel revision QA gate (72) and a business-book framework library (73, install business subset only). No replacements. 153/153 (100%) tested.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.

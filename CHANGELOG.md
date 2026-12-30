@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.17 · 2026-12-30
+- 每日巡检（轮换：写作出版/商家电商/商业管理/法律合规）：新增 2 条已实测 pass，无替换、无 fail 删除。写作 改稿守门（xgmt1234/novel-revision-checker，0★ 2026-12-29 新仓、MIT 实读；单文件纯标准库零依赖，审查无联网/凭证/删文件；隔离真跑 unittest 21/21、假改稿判 near-copy 51.1%+3 硬阻断退出码 1、好改稿 2.1% 退出码 0；72 分高于写作包原中位 71.5；坑：新仓维护史极短标注观察、只做验收裁判与创作类搭配）。商业 名著框架（wondelai/skills，4,657★、MIT 实读；67 个畅销书框架+引导旅程、本体纯 Markdown 无凭证/付费；方法论走查蓝海战略虚构奶茶店案例 9 步完整，67 个未逐个验质量实测分封顶；73 分高于商业包原中位 63；坑：英文、只装商业子集勿 --all、框架为方法论转述非原著）。
+- 商家/法律本轮无合格补充（宁缺毋滥）：商家最高 KrisWuli006/ecommerce-product-image-skill conditional 73 < 中位 74；法律最高 blueclause/skills conditional 62（无非法律意见免责+无中国适配）不给 pass。farrashaykar/not-just-x（661★ MIT，80 分）与 Humanizer-zh 同功能、未达替换线 96，不入。phuryn/product-engineering（65 弱 pass，与 pm-skills 同作者重叠）留候选队列。
+- 复查本组 25 个上游仓库：无归档、许可证无变化（Shopify 仍无许可证、refine-legal-chinese/Product-Manager-Skills/academic-research-skills 非商用不变）；Shopify/agent-skills（2026-04-01）、zh-xx/legal-assistant-skills（2026-04-18）、sboghossian/master-claude-for-legal（2026-05-18）最后提交超 6 个月，标记待替换观察，本轮无同功能合格新品故不替换；evolsb/claude-legal-skill 最后提交 2026-07-23 临界观察。
+- 累计 153 条、已实测 153/153（100%），写作出版 7/7、商业管理 9/9。CATALOG/README/registry/公开评分表/选装页同步。
+
 ## v0.3.16 · 2026-12-29
 - 修复选装页一键复制/下载在文件预览与微信等受限环境不好用：复制三级兜底（Clipboard API→execCommand→弹窗手动复制），下载被拦时弹窗给出内容手动保存。
 - 新增第 17 类目「远程兼职赚钱」12 条（Jason 指定兼职/远程/赚钱单独成包）：n8n自动化（n8n-io/n8n，68 conditional）由商业管理迁入主归属，商业管理 9→8 条；新增 11 条审查实测（星数 2026-12-29 快照）。
