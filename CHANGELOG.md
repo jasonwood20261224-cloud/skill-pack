@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.18 · 2026-12-31
+- 每日巡检（轮换：地产家居/金融财务/办公效率/设计创意）：新增 5 条已实测 pass，无替换、无 fail 删除。金融 研报审计（sleeeeeepy-adam/financial-report-auditor，0★ 新仓、MIT 实读，纯标准库无联网/凭证，unittest 19/19 真跑，72 分高于金融包原中位 67；坑：新仓观察、限单币种正 EPS 模型、不构成投资建议）；接单算税（zxfpro/TaxPilot-CN，0★ 新仓、Apache-2.0 实读，附政策原文，npm test 24/24 且 CLI 复算与文档逐字一致，71 分；坑：政策核对日 2026-12-29 不自动同步、未算增值税/分红）。设计 编辑图解（cathrynlavery/diagram-design，84,893★、MIT，54 种图解填补空白位，校验脚本真跑全 OK，87 分；坑：英文、样例引 Google Fonts、只装 skill 子集）；文章成图（threerocks/article2media，761★、MIT，中文文章转长图/卡片/海报，单元测试 64 项全过且真渲染海报 0 错误，84 分；坑：需 Node 22+/Chrome、抓取注意平台条款版权）；设计审稿（pbakaus/impeccable，134,079★、Apache-2.0，24 命令+63 条检测规则方法论走查，检测器二进制未真跑故弱 pass、实测分封顶，81 分；坑：英文、live 改源码权限面大、与 unslop/design-taste 三选一勿叠装）。
+- 未替换 design-taste-frontend：impeccable 81 对其库内 69 高 12 分，但 69 含星数快照缺失（星级分 0），上游实为 135k★ 且 2026-12-25 仍活跃，非落后条目，故作补充并注明三选一，不降旧条目。
+- 地产/办公本轮无合格补充（宁缺毋滥）：地产最高 rodiqb/house-planner 与 andrewgcross/interior-lighting-skill 同为 60 < 中位 65；办公最高 aijacob/spillcheck pass 72 < 中位 75（候选队列优先）。无许可证一票否决：nekt0/wall-street-skills、chenjian200501-pixel/home-3d-studio、twhsi/skills 均无 LICENSE 不入。
+- 复查本组 30 个上游仓库：无归档、无已确认许可证变化（guizang-ppt-skill 仍 AGPL-3.0、openai/plugins 仍无根 LICENSE）；停更超 6 个月标记待替换 2 处——zarazhangrui/frontend-slides（最后提交 2026-06-23，办公头部 87 分，暂无同功能合格新品）、alonw0/web-asset-generator（2026-01-28，约 11 个月）；jiemianduan/poster-style-transfer（2026-08-07）临界观察；gadicc/yahoo-finance2 根目录未读到 LICENSE 文件（表内记 MIT）待下轮人工核实。
+- 累计 158 条、已实测 158/158（100%），金融财务 10/10、设计创意 10/10。CATALOG/README/registry/公开评分表/选装页同步。
+
 ## v0.3.17 · 2026-12-30
 - 每日巡检（轮换：写作出版/商家电商/商业管理/法律合规）：新增 2 条已实测 pass，无替换、无 fail 删除。写作 改稿守门（xgmt1234/novel-revision-checker，0★ 2026-12-29 新仓、MIT 实读；单文件纯标准库零依赖，审查无联网/凭证/删文件；隔离真跑 unittest 21/21、假改稿判 near-copy 51.1%+3 硬阻断退出码 1、好改稿 2.1% 退出码 0；72 分高于写作包原中位 71.5；坑：新仓维护史极短标注观察、只做验收裁判与创作类搭配）。商业 名著框架（wondelai/skills，4,657★、MIT 实读；67 个畅销书框架+引导旅程、本体纯 Markdown 无凭证/付费；方法论走查蓝海战略虚构奶茶店案例 9 步完整，67 个未逐个验质量实测分封顶；73 分高于商业包原中位 63；坑：英文、只装商业子集勿 --all、框架为方法论转述非原著）。
 - 商家/法律本轮无合格补充（宁缺毋滥）：商家最高 KrisWuli006/ecommerce-product-image-skill conditional 73 < 中位 74；法律最高 blueclause/skills conditional 62（无非法律意见免责+无中国适配）不给 pass。farrashaykar/not-just-x（661★ MIT，80 分）与 Humanizer-zh 同功能、未达替换线 96，不入。phuryn/product-engineering（65 弱 pass，与 pm-skills 同作者重叠）留候选队列。

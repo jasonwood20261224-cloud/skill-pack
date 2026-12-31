@@ -7,7 +7,7 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.17 · 17 行业 · 153 条 · 已实测 153/153（100%）)
+## 现在有什么 / What's inside (v0.3.18 · 17 行业 · 158 条 · 已实测 158/158（100%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
@@ -20,9 +20,9 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 商业管理 Business | 9 | 9 | [packs/商业管理.md](packs/商业管理.md) |
 | 法律合规 Legal | 7 | 7 | [packs/法律合规.md](packs/法律合规.md) |
 | 地产家居 Real Estate & Home | 8 | 8 | [packs/地产家居.md](packs/地产家居.md) |
-| 金融财务 Finance | 8 | 8 | [packs/金融财务.md](packs/金融财务.md) |
+| 金融财务 Finance | 10 | 10 | [packs/金融财务.md](packs/金融财务.md) |
 | 办公效率 Office | 7 | 7 | [packs/办公效率.md](packs/办公效率.md) |
-| 设计创意 Design | 7 | 7 | [packs/设计创意.md](packs/设计创意.md) |
+| 设计创意 Design | 10 | 10 | [packs/设计创意.md](packs/设计创意.md) |
 | 3D与游戏 3D & Games | 10 | 10 | [packs/3D与游戏.md](packs/3D与游戏.md) |
 | 编程开发 Coding | 7 | 7 | [packs/编程开发.md](packs/编程开发.md) |
 | 数据研究 Data & Research | 8 | 8 | [packs/数据研究.md](packs/数据研究.md) |
@@ -31,8 +31,8 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 
 **选装页 / Picker**：[docs/index.html](docs/index.html)（筛选/勾选/一键复制安装指令；GitHub Pages 开启后为 https://jasonwood20261224-cloud.github.io/skill-pack/ ）
 
-v0.3.17 每日巡检（写作/商家/商业/法律）新增 2 条已实测 pass：改稿守门（xgmt1234/novel-revision-checker，72 分，中文网文改稿验收门禁真跑 21/21）与名著框架（wondelai/skills，73 分，67 个畅销书框架只装商业子集）；无替换。累计 153 条、已实测 153/153（100%）。
-v0.3.17 daily patrol (Writing/E-commerce/Business/Legal) adds 2 tested passes: a Chinese web-novel revision QA gate (72) and a business-book framework library (73, install business subset only). No replacements. 153/153 (100%) tested.
+v0.3.18 每日巡检（地产/金融/办公/设计）新增 5 条已实测 pass：金融 研报审计（72，中文研报复算真跑 19/19）、接单算税（71，大陆一人经营者税后利润复算 24/24）；设计 编辑图解（87，54 种图解）、文章成图（84，中文文章转长图/卡片/海报真渲染）、设计审稿（81 弱 pass，检测器未真跑，与 unslop/design-taste 三选一）；无替换。累计 158 条、已实测 158/158（100%）。
+v0.3.18 daily patrol (Real Estate/Finance/Office/Design) adds 5 tested passes: research-report auditor (72), China solo-operator tax calculator (71), editorial diagram design (87), article-to-long-image/poster (84), design critique/audit (81, weak pass). No replacements. 158/158 (100%) tested.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.

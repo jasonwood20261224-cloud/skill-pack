@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.17",
+ "pack_version": "0.3.18",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -290,7 +290,7 @@
    "tested_verdict": "pass"
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "selection": {
   "states": {
    "recommended": "推荐：默认勾选 [x]，整包确认时一并安装（仍逐个审查）",
@@ -1038,8 +1038,8 @@
   },
   {
    "industry": "金融财务",
-   "entries": 8,
-   "tested": 8,
+   "entries": 10,
+   "tested": 10,
    "pack": "packs/金融财务.md"
   },
   {
@@ -1050,8 +1050,8 @@
   },
   {
    "industry": "设计创意",
-   "entries": 7,
-   "tested": 7,
+   "entries": 10,
+   "tested": 10,
    "pack": "packs/设计创意.md"
   },
   {
@@ -1095,11 +1095,11 @@
   "note": "不唯星级：实测>星级，低星新锐靠实测翻身；未实测标预评分默认不勾"
  },
  "tested_summary": {
-  "total": 153,
-  "tested": 153,
+  "total": 158,
+  "tested": 158,
   "tested_ratio": "100%",
   "new_tested_v033": 4,
-  "pass": 46,
+  "pass": 51,
   "conditional": 95,
   "fail": 1,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
@@ -1116,7 +1116,8 @@
   "new_tested_v0314": 2,
   "new_tested_v0315": 1,
   "new_tested_v0316": 11,
-  "new_tested_v0317": 2
+  "new_tested_v0317": 2,
+  "new_tested_v0318": 5
  },
  "tested_entries": [
   {
@@ -2036,6 +2037,36 @@
    "industry": "商业管理",
    "verdict": "pass",
    "score": 73
+  },
+  {
+   "name": "sleeeeeepy-adam/financial-report-auditor",
+   "industry": "金融财务",
+   "verdict": "pass",
+   "score": 72
+  },
+  {
+   "name": "zxfpro/TaxPilot-CN",
+   "industry": "金融财务",
+   "verdict": "pass",
+   "score": 71
+  },
+  {
+   "name": "cathrynlavery/diagram-design",
+   "industry": "设计创意",
+   "verdict": "pass",
+   "score": 87
+  },
+  {
+   "name": "threerocks/article2media",
+   "industry": "设计创意",
+   "verdict": "pass",
+   "score": 84
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "industry": "设计创意",
+   "verdict": "pass",
+   "score": 81
   }
  ]
 }
