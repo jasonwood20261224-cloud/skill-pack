@@ -7,7 +7,7 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.18 · 17 行业 · 158 条 · 已实测 158/158（100%）)
+## 现在有什么 / What's inside (v0.3.19 · 17 行业 · 161 条 · 已实测 161/161（100%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
@@ -23,16 +23,16 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 金融财务 Finance | 10 | 10 | [packs/金融财务.md](packs/金融财务.md) |
 | 办公效率 Office | 7 | 7 | [packs/办公效率.md](packs/办公效率.md) |
 | 设计创意 Design | 10 | 10 | [packs/设计创意.md](packs/设计创意.md) |
-| 3D与游戏 3D & Games | 10 | 10 | [packs/3D与游戏.md](packs/3D与游戏.md) |
+| 3D与游戏 3D & Games | 11 | 11 | [packs/3D与游戏.md](packs/3D与游戏.md) |
 | 编程开发 Coding | 7 | 7 | [packs/编程开发.md](packs/编程开发.md) |
-| 数据研究 Data & Research | 8 | 8 | [packs/数据研究.md](packs/数据研究.md) |
+| 数据研究 Data & Research | 10 | 10 | [packs/数据研究.md](packs/数据研究.md) |
 | 生活服务 Life | 7 | 7 | [packs/生活服务.md](packs/生活服务.md) |
 | 远程兼职赚钱 Remote & Freelance | 12 | 12 | [packs/远程兼职赚钱.md](packs/远程兼职赚钱.md) |
 
 **选装页 / Picker**：[docs/index.html](docs/index.html)（筛选/勾选/一键复制安装指令；GitHub Pages 开启后为 https://jasonwood20261224-cloud.github.io/skill-pack/ ）
 
-v0.3.18 每日巡检（地产/金融/办公/设计）新增 5 条已实测 pass：金融 研报审计（72，中文研报复算真跑 19/19）、接单算税（71，大陆一人经营者税后利润复算 24/24）；设计 编辑图解（87，54 种图解）、文章成图（84，中文文章转长图/卡片/海报真渲染）、设计审稿（81 弱 pass，检测器未真跑，与 unslop/design-taste 三选一）；无替换。累计 158 条、已实测 158/158（100%）。
-v0.3.18 daily patrol (Real Estate/Finance/Office/Design) adds 5 tested passes: research-report auditor (72), China solo-operator tax calculator (71), editorial diagram design (87), article-to-long-image/poster (84), design critique/audit (81, weak pass). No replacements. 158/158 (100%) tested.
+v0.3.19 每日巡检（3D与游戏/编程开发/数据研究/生活服务）新增 3 条已实测 pass：3D 游戏打磨诊断（67，20 个纯 Markdown skill，audit 走查命中 3 个预埋问题）；数据 实证三件套（70，validate+unittest 全过）、亚马逊选品（72，中文离线选品分析，unittest 20 项全过，数据自备不抓取）；编程/生活本轮无合格补充，无替换。累计 161 条、已实测 161/161（100%）。
+v0.3.19 daily patrol (3D & Games/Coding/Data/Life) adds 3 tested passes: game-feel/polish diagnostics (67), empirical-research trio (70), Amazon product research offline analysis (72). No replacements. 161/161 (100%) tested.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.19 · 2027-01-01
+- 每日巡检（轮换：3D与游戏/编程开发/数据研究/生活服务，远程兼职赚钱同组留意）：新增 3 条已实测 pass，无替换、无 fail 删除。3D 游戏打磨诊断（ndragun92/gamedev-craft，478★、MIT 实读，20 个纯 Markdown skill 源于作者两款已上架游戏，audit 走查虚构 demo 逐项命中 3 个预埋问题，67 分恰达 3D 包原中位 67；坑：英文、2026-12-17 新仓观察、全装占上下文建议只装 audit、install.py 未运行装前需审）。数据 实证三件套（frankchu91/elemental-agent-skills，297★、MIT 实读，原则/目标/最便宜证伪检查闭环，validate.py+unittest 全过含中文用例，70 分高于数据包原中位 66；坑：三件套整装才成环、英文正文）；亚马逊选品（KrisWuli006/amazon-product-research-skill，106★、MIT 实读，中文离线选品/竞品分析，unittest 20 项全 OK、无需 API Key，72 分；坑：数据自备不抓亚马逊、样本虚构已标注、销量宣称未核实、只装 skill 子集）。
+- 编程/生活/远程本轮无合格补充（宁缺毋滥）：编程中位 78，最高 alibaba/open-code-review（62,444★ 阿里官方 Apache-2.0，代码审查空白位）conditional 74 未真跑，下轮优先补测 delegate 模式；garrytan/gstack conditional 70 侵入性大且与现有重叠。生活最高 career-ops-hq/career-ops（92,029★ MIT，中文 README）conditional 77 未真跑（克隆超时），深测后再议；对 ResumeSkills 80 未高 8 分不构成替换。远程无明显好货。
+- 不合格示例：luisMDev/game-mechanics-skill 无 LICENSE 且为他人帖子逐字转录，版权风险 fail；op7418/guizang-game-skill AGPL+付费素材依赖 conditional 54；kevin-2023-code/job-agent curl|sh 免确认安装+可自动投递 conditional 60。
+- 复查本组 32 个上游仓库：无归档、无许可证变化；停更超 6 个月标记待替换 3 处——Aider-AI/aider（最后提交 2026-05-22，编程）、Paramchoudhary/ResumeSkills（2026-06-19，生活头部 80 分）、liyupi/yupi-skill（2026-04-09，生活）；均暂无同功能合格新品，先标记观察不降位。
+- 累计 161 条、已实测 161/161（100%），3D与游戏 11/11、数据研究 10/10。CATALOG/README/registry/公开评分表/选装页同步。
+
 ## v0.3.18 · 2026-12-31
 - 每日巡检（轮换：地产家居/金融财务/办公效率/设计创意）：新增 5 条已实测 pass，无替换、无 fail 删除。金融 研报审计（sleeeeeepy-adam/financial-report-auditor，0★ 新仓、MIT 实读，纯标准库无联网/凭证，unittest 19/19 真跑，72 分高于金融包原中位 67；坑：新仓观察、限单币种正 EPS 模型、不构成投资建议）；接单算税（zxfpro/TaxPilot-CN，0★ 新仓、Apache-2.0 实读，附政策原文，npm test 24/24 且 CLI 复算与文档逐字一致，71 分；坑：政策核对日 2026-12-29 不自动同步、未算增值税/分红）。设计 编辑图解（cathrynlavery/diagram-design，84,893★、MIT，54 种图解填补空白位，校验脚本真跑全 OK，87 分；坑：英文、样例引 Google Fonts、只装 skill 子集）；文章成图（threerocks/article2media，761★、MIT，中文文章转长图/卡片/海报，单元测试 64 项全过且真渲染海报 0 错误，84 分；坑：需 Node 22+/Chrome、抓取注意平台条款版权）；设计审稿（pbakaus/impeccable，134,079★、Apache-2.0，24 命令+63 条检测规则方法论走查，检测器二进制未真跑故弱 pass、实测分封顶，81 分；坑：英文、live 改源码权限面大、与 unslop/design-taste 三选一勿叠装）。
 - 未替换 design-taste-frontend：impeccable 81 对其库内 69 高 12 分，但 69 含星数快照缺失（星级分 0），上游实为 135k★ 且 2026-12-25 仍活跃，非落后条目，故作补充并注明三选一，不降旧条目。
