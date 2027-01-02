@@ -69,7 +69,7 @@
   }
  ],
  "note": "选型依据 v0.2 起改为：官方出品/高星高安装量（大家都需要的强候选）+ 实测把关，不再只参照维护者个人装机。实测条目可默认勾选；强候选未实测默认不勾，勾选=审查后试装并做验证任务，测过才升级推荐。星数为仓库级快照 2026-12-28，会漂移。",
- "pack_version": "0.3.19",
+ "pack_version": "0.3.21",
  "skills": [
   {
    "install": "从原仓库安装，装前审查",
@@ -290,7 +290,7 @@
    "tested_verdict": "pass"
   }
  ],
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "selection": {
   "states": {
    "recommended": "推荐：默认勾选 [x]，整包确认时一并安装（仍逐个审查）",
@@ -538,7 +538,7 @@
    ],
    "role": "动效剪辑",
    "source": "https://github.com/remotion-dev/skills",
-   "license": "仓库无LICENSE；Remotion本体自有许可证（个人及≤3人团队免费含商用，4人+需Company License）",
+   "license": "已补 LICENSE.md；Remotion 两档许可证（个人及≤3人团队免费含商用，4人+需 Company License）",
    "stars_snapshot": "10,439(2026-12-28)",
    "why_everyone_needs": "官方14个 skill：React 代码做视频、批量渲染、字幕",
    "pitfalls": "需Node+Remotion项目，渲染吃CPU/内存；商用先确认团队人数；本机只装3个子skill，完整集未测",
@@ -559,7 +559,7 @@
    "license": "MIT（GSAP及插件免费含商用）",
    "stars_snapshot": "20,566(2026-12-28)",
    "why_everyone_needs": "官方8个 skill：core/timeline/ScrollTrigger/SplitText 动效地基",
-   "pitfalls": "本身不渲染视频，需配渲染器；本机已装未进热档，完整联测未做",
+   "pitfalls": "本身不渲染视频，需配渲染器；本机已装未进热档，完整联测未做｜2027-01-02巡检：上游最后提交2026-04-21停更>8个月，标记待替换观察（暂无同功能合格新品，不降位）",
    "priority": "P0",
    "tested": true,
    "recommendation": "recommended",
@@ -672,7 +672,7 @@
    ],
    "role": "配音",
    "source": "https://github.com/rany2/edge-tts",
-   "license": "Other/NOASSERTION（商用条款未明）",
+   "license": "LGPL-3.0（srt.py 例外；微软声音/服务商用未授权）",
    "stars_snapshot": "13,004(2026-12-28)",
    "why_everyone_needs": "免key中文神经语音配音，同时出MP3+SRT，零成本入门",
    "pitfalls": "非官方客户端接口可变/限流；商用授权不清，标注风险、不可作唯一配音方案；文本上云",
@@ -984,14 +984,14 @@
  "industries": [
   {
    "industry": "通用必装",
-   "entries": 12,
-   "tested": 12,
+   "entries": 13,
+   "tested": 13,
    "pack": "packs/通用必装.md"
   },
   {
    "industry": "视频制作",
-   "entries": 21,
-   "tested": 21,
+   "entries": 22,
+   "tested": 22,
    "pack": "packs/短视频创作者.md"
   },
   {
@@ -1002,8 +1002,8 @@
   },
   {
    "industry": "课程讲解",
-   "entries": 9,
-   "tested": 9,
+   "entries": 10,
+   "tested": 10,
    "pack": "packs/课程讲解.md"
   },
   {
@@ -1074,8 +1074,8 @@
   },
   {
    "industry": "生活服务",
-   "entries": 7,
-   "tested": 7,
+   "entries": 8,
+   "tested": 8,
    "pack": "packs/生活服务.md"
   },
   {
@@ -1095,11 +1095,11 @@
   "note": "不唯星级：实测>星级，低星新锐靠实测翻身；未实测标预评分默认不勾"
  },
  "tested_summary": {
-  "total": 161,
-  "tested": 161,
+  "total": 165,
+  "tested": 165,
   "tested_ratio": "100%",
   "new_tested_v033": 4,
-  "pass": 54,
+  "pass": 58,
   "conditional": 95,
   "fail": 1,
   "note": "pass才默认勾；conditional写清缺什么默认不勾；未测预评分封顶69",
@@ -1118,7 +1118,9 @@
   "new_tested_v0316": 11,
   "new_tested_v0317": 2,
   "new_tested_v0318": 5,
-  "new_tested_v0319": 3
+  "new_tested_v0319": 3,
+  "new_tested_v0320": 3,
+  "new_tested_v0321": 1
  },
  "tested_entries": [
   {
@@ -2086,6 +2088,30 @@
    "industry": "数据研究",
    "verdict": "pass",
    "score": 72
+  },
+  {
+   "name": "JuliusBrussee/caveman",
+   "industry": "通用必装",
+   "verdict": "pass",
+   "score": 82
+  },
+  {
+   "name": "zenstory-ai/drama-skills",
+   "industry": "视频制作",
+   "verdict": "pass",
+   "score": 77
+  },
+  {
+   "name": "anthropics/k12-teacher-skills",
+   "industry": "课程讲解",
+   "verdict": "pass",
+   "score": 69
+  },
+  {
+   "name": "Renhuai123/ziwei-doushu",
+   "industry": "生活服务",
+   "verdict": "pass",
+   "score": 85
   }
  ]
 }

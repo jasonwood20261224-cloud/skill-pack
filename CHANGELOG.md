@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.3.21 · 2027-01-02
+- 生活服务新增 1 条已实测 pass（维护者指定收录）：紫微排盘（Renhuai123/ziwei-doushu，22,041★、4,300 fork，代码 MIT/数据集 CC BY 4.0，85 分为生活包新头部）。本机真跑：克隆 133MB、npm ci 126 包成功，generateChart 传公历年月日+时辰支+性别 90ms 出完整十二宫盘（主星/辅星/煞星/亮度/大限/命主身主齐），自带 31 个回归测试文件全过（20 张标准盘逐宫逐星、3975 张逐年校验、闰月/真太阳时/港澳台夏令时边界）。基于倪海厦《天纪》、底层 iztro 加自有修正，带格局知识库与古籍原文素材。坑：只是排盘引擎、解读文案需自接；133MB 偏重需 Node；命理仅供娱乐与传统文化参考，不作人生决策依据。无替换、无 fail 删除。
+- 累计 165 条、已实测 165/165（100%），生活服务 8/8。CATALOG/README/registry/公开评分表/选装页同步。
+
+## v0.3.20 · 2027-01-02
+- 每日巡检（轮换：通用必装/视频制作/传媒运营/课程讲解）：新增 3 条已实测 pass，无替换、无 fail 删除。通用 省话模式（JuliusBrussee/caveman，129,904★、Apache-2.0 实读，核心 skill 仅 89 行纯提示词，走查压缩运维说明否定/数字/命令逐字保留、安全警告改回完整句，82 分高于通用包原中位 80.5；坑：只装单个 skill，整仓 CLI 默认使用统计遥测+hooks 须另行审查并可关）。视频 短剧全流程（zenstory-ai/drama-skills，6,564★、MIT 实读，12 个中文 skill 点子→剧本→分镜→提示词→成片，连戏锁防跨镜穿帮，review 走查逐项命中 3 个预埋问题，77 分高于视频包原中位 71；坑：按阶段挑装、README 付费 API 广告为可选且有确认门禁、脚本未真跑）。课程 官方K12备课（anthropics/k12-teacher-skills，728★、Apache-2.0 实读，Anthropic 官方教案/分层教学/形成性检查，形成性检查走查通过，69 分高于课程包原中位 65；坑：英文+美国 CCSS 课标需适配、plugin 含 11 个第三方 MCP 默认不开）。
+- 传媒本轮无合格补充（宁缺毋滥）：最高 dososo/blcaptain-book-pages conditional 66 差中位 1 分（真渲染一页后复评）；PestoPost/claude-marketing-skills pass 62 未达中位观察。候选队列：kajisho5/ffmpeg-skill（conditional 74，优先补测真跑）、addsumtech/slides_maker（conditional 71，优先补测，真跑 pass 后可议替换 AGPL 的 dashi-ppt-skill）、Vincentwei1021/video-shotcraft（72）、tt-a1i/archify（77，转设计与 diagram-design 二选一）。
+- 不合格示例：vercel-labs/agent-skills 官方出品但仓库无 LICENSE 文件（README 仅写 MIT），按规则 fail 不进库。
+- 复查本组 42 个上游仓库：无归档。停更标记待替换：greensock/GSAP-skills（最后提交 2026-04-21，停更>8 个月，视频包头部 85 分暂无同功能合格新品，先标记不降位）、blacktwist/social-media-skills（默认分支 HEAD 停在 2026-05-01 但 pushed_at 2026-12-24 口径冲突，下轮核分支）；anything-to-course（2026-07-07）与 academic-pptx-skill（2026-07-14）临界观察。许可证记录更新：edge-tts 已澄清 LGPL-3.0（srt.py 例外，微软声音/服务商用仍未授权，分数 60→63）、remotion-dev/skills 已补 LICENSE.md（两档许可证）。
+- 累计 164 条、已实测 164/164（100%），通用必装 13/13、视频制作 22/22、课程讲解 10/10。CATALOG/README/registry/公开评分表/选装页同步。
+
 ## v0.3.19 · 2027-01-01
 - 每日巡检（轮换：3D与游戏/编程开发/数据研究/生活服务，远程兼职赚钱同组留意）：新增 3 条已实测 pass，无替换、无 fail 删除。3D 游戏打磨诊断（ndragun92/gamedev-craft，478★、MIT 实读，20 个纯 Markdown skill 源于作者两款已上架游戏，audit 走查虚构 demo 逐项命中 3 个预埋问题，67 分恰达 3D 包原中位 67；坑：英文、2026-12-17 新仓观察、全装占上下文建议只装 audit、install.py 未运行装前需审）。数据 实证三件套（frankchu91/elemental-agent-skills，297★、MIT 实读，原则/目标/最便宜证伪检查闭环，validate.py+unittest 全过含中文用例，70 分高于数据包原中位 66；坑：三件套整装才成环、英文正文）；亚马逊选品（KrisWuli006/amazon-product-research-skill，106★、MIT 实读，中文离线选品/竞品分析，unittest 20 项全 OK、无需 API Key，72 分；坑：数据自备不抓亚马逊、样本虚构已标注、销量宣称未核实、只装 skill 子集）。
 - 编程/生活/远程本轮无合格补充（宁缺毋滥）：编程中位 78，最高 alibaba/open-code-review（62,444★ 阿里官方 Apache-2.0，代码审查空白位）conditional 74 未真跑，下轮优先补测 delegate 模式；garrytan/gstack conditional 70 侵入性大且与现有重叠。生活最高 career-ops-hq/career-ops（92,029★ MIT，中文 README）conditional 77 未真跑（克隆超时），深测后再议；对 ResumeSkills 80 未高 8 分不构成替换。远程无明显好货。

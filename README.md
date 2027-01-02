@@ -7,14 +7,14 @@
 
 Switching agents or machines hurts not for lack of skills, but not knowing which to install — then they sit unused and can't be found when needed. SkillPack is not a directory: no quantity race. Every entry carries a hands-on test verdict, license, size, machine requirements, and real pitfalls. Untested items are labeled untested, never faked.
 
-## 现在有什么 / What's inside (v0.3.19 · 17 行业 · 161 条 · 已实测 161/161（100%）)
+## 现在有什么 / What's inside (v0.3.21 · 17 行业 · 165 条 · 已实测 165/165（100%）)
 
 | 行业 Industry | 条数 | 已实测 Tested | 包 Pack |
 |---|---|---|---|
-| 通用必装 General | 12 | 12 | [packs/通用必装.md](packs/通用必装.md) |
-| 视频制作 Video | 21 | 21 | [packs/短视频创作者.md](packs/短视频创作者.md) |
+| 通用必装 General | 13 | 13 | [packs/通用必装.md](packs/通用必装.md) |
+| 视频制作 Video | 22 | 22 | [packs/短视频创作者.md](packs/短视频创作者.md) |
 | 传媒运营 Media Ops | 9 | 9 | [packs/传媒运营.md](packs/传媒运营.md) |
-| 课程讲解 Teaching | 9 | 9 | [packs/课程讲解.md](packs/课程讲解.md) |
+| 课程讲解 Teaching | 10 | 10 | [packs/课程讲解.md](packs/课程讲解.md) |
 | 写作出版 Writing | 7 | 7 | [packs/写作出版.md](packs/写作出版.md) |
 | 商家电商 E-commerce | 5 | 5 | [packs/商家电商.md](packs/商家电商.md) |
 | 商业管理 Business | 9 | 9 | [packs/商业管理.md](packs/商业管理.md) |
@@ -26,13 +26,13 @@ Switching agents or machines hurts not for lack of skills, but not knowing which
 | 3D与游戏 3D & Games | 11 | 11 | [packs/3D与游戏.md](packs/3D与游戏.md) |
 | 编程开发 Coding | 7 | 7 | [packs/编程开发.md](packs/编程开发.md) |
 | 数据研究 Data & Research | 10 | 10 | [packs/数据研究.md](packs/数据研究.md) |
-| 生活服务 Life | 7 | 7 | [packs/生活服务.md](packs/生活服务.md) |
+| 生活服务 Life | 8 | 8 | [packs/生活服务.md](packs/生活服务.md) |
 | 远程兼职赚钱 Remote & Freelance | 12 | 12 | [packs/远程兼职赚钱.md](packs/远程兼职赚钱.md) |
 
 **选装页 / Picker**：[docs/index.html](docs/index.html)（筛选/勾选/一键复制安装指令；GitHub Pages 开启后为 https://jasonwood20261224-cloud.github.io/skill-pack/ ）
 
-v0.3.19 每日巡检（3D与游戏/编程开发/数据研究/生活服务）新增 3 条已实测 pass：3D 游戏打磨诊断（67，20 个纯 Markdown skill，audit 走查命中 3 个预埋问题）；数据 实证三件套（70，validate+unittest 全过）、亚马逊选品（72，中文离线选品分析，unittest 20 项全过，数据自备不抓取）；编程/生活本轮无合格补充，无替换。累计 161 条、已实测 161/161（100%）。
-v0.3.19 daily patrol (3D & Games/Coding/Data/Life) adds 3 tested passes: game-feel/polish diagnostics (67), empirical-research trio (70), Amazon product research offline analysis (72). No replacements. 161/161 (100%) tested.
+v0.3.21 生活服务新增 1 条已实测 pass：紫微排盘（85，Renhuai123/ziwei-doushu 22,041 星，倪海厦《天纪》体系开源排盘引擎，90ms 出完整十二宫盘、自带 31 个回归测试全过，代码 MIT/数据集 CC BY 4.0；只是排盘引擎，解读文案自接，命理仅供娱乐参考）。累计 165 条、已实测 165/165（100%）。
+v0.3.21 adds 1 tested pass to Life: Ziwei Doushu chart engine (85, 22,041 stars, MIT/CC BY 4.0, full 12-palace chart in 90ms, 31 regression suites passing; charting only, interpretation is yours to write). 165/165 (100%) tested.
 
 **评分口径 / Scoring**：实测 30 > 星级 20（对数折算）> 许可证 15 > 易用 15 > 中文 10 > 维护 10。不唯星级：低星新锐照样推，靠实测翻身（本仓库刚起步时也只有 1 星）；没测的标预评分、封顶 69、默认不勾。全部条目的分项与总分公开在 [docs/评分表.md](docs/评分表.md)，实测淘汰的从包里删掉、只在淘汰区留理由。
 Hands-on testing (30) outweighs GitHub stars (20, log-scaled). Low-star newcomers still get recommended and earn their place by testing — this repo itself started with 1 star. Untested = provisional score, capped at 69, unchecked by default.
